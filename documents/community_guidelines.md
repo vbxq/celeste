@@ -1,7 +1,22 @@
 # Celeste Community Guidelines
 
-**Effective: July 23, 2026**  
-**Last updated: July 23, 2026**
+**Effective: July 24, 2026**  
+**Last updated: July 24, 2026**
+
+## The short version
+
+This is the long, careful version of our community rules. Here is the honest summary first, in plain language.  
+If the two ever seem to disagree, the detailed text governs, but the spirit is simple.
+
+- **Be free, not cruel.** Express yourself, disagree, joke, debate, and build communities with their own rules. Just not at the cost of someone else's safety, dignity, privacy, or legal rights.
+- **Some things are never allowed, anywhere, under any excuse.** Anything that sexualizes a minor, grooming, credible threats, doxxing, sharing intimate images without consent, hateful attacks on people for who they are, and using Celeste for serious illegal activity.
+- **We protect minors first.** Child safety is the one place we are absolute: no context, no fiction, no private-message exception. We report child sexual abuse material to the authorities.
+- **Your server is your house.** Server owners can set stricter rules than ours. Celeste acts at the platform level on what is illegal, dangerous, or an attack on the service. The rest is community moderation, blocking, and leaving.
+- **Context counts, and so does honesty.** We look at intent and setting, so education, journalism, recovery, and counterspeech are not the same as the harm they discuss. But calling something "just a joke" or "just fiction" does not make prohibited content acceptable.
+
+See something? Use the in-app report tools. Everything below is the detail.
+
+---
 
 Celeste exists so that people can communicate, build communities, create things together, and spend time with the people who matter to them.
 
