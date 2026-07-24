@@ -1,5 +1,8 @@
 ## Celeste Privacy Policy
 
+**Effective: July 24, 2026**  
+**Last updated: July 24, 2026**
+
 ## The short version
 
 This is the long, careful version of our privacy policy, written to hold up legally. Here is the honest summary first, in plain language. If the two ever seem to disagree, the detailed text governs, but we have worked to make them say the same thing.
