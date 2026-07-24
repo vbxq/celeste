@@ -1,7 +1,23 @@
 # Celeste Terms of Service
 
-**Effective: July 23, 2026**  
-**Last updated: July 23, 2026**
+**Effective: July 24, 2026**  
+**Last updated: July 24, 2026**
+
+## The short version
+
+This is the long, careful version of our terms, written to hold up legally. Here is the honest summary first, in plain language.  
+If the two ever seem to disagree, the detailed text governs, but we have worked to make them say the same thing.
+
+- **Your stuff stays yours.** You keep the rights to what you post. We only take the permission needed to run the service: to store your content, show it to the people you send it to, and keep it working. We do not sell your private messages, use them for ads, or train AI models on them.
+- **The rules live in the Community Guidelines.** In short: we step in when something is illegal, dangerous, or attacks the service. The rest is left to server owners and to you, through blocking, leaving, and reporting.
+- **We can act, and you can appeal.** We may remove content, restrict features, or close accounts that break the rules. Decisions are not arbitrary: we explain them where the law requires, and you can appeal a platform-level decision for free.
+- **Celeste is provided as it is.** We work hard on reliability, but we cannot promise perfect uptime or that nothing is ever lost. Keep your own copy of anything you cannot afford to lose.
+- **You must be at least 13** (older where your country requires it), and you are responsible for keeping your account secure.
+- **French & European law applies**, and nothing here takes away the consumer or data-protection rights the law guarantees you.
+
+Everything below is the detail behind these points.
+
+---
 
 Welcome to Celeste!
 
