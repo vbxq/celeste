@@ -1,589 +1,326 @@
 # Celeste Terms of Service
 
-**Effective: July 24, 2026**  
-**Last updated: July 24, 2026**
+**Effective: January 15, 2027**  
+**Last updated: December 28, 2026**
 
 ## The short version
 
-This is the long, careful version of our terms, written to hold up legally. Here is the honest summary first, in plain language.  
-If the two ever seem to disagree, the detailed text governs, but we have worked to make them say the same thing.
-
-- **Your stuff stays yours.** You keep the rights to what you post. We only take the permission needed to run the service: to store your content, show it to the people you send it to, and keep it working. We do not sell your private messages, use them for ads, or train AI models on them.
-- **The rules live in the Community Guidelines.** In short: we step in when something is illegal, dangerous, or attacks the service. The rest is left to server owners and to you, through blocking, leaving, and reporting.
-- **We can act, and you can appeal.** We may remove content, restrict features, or close accounts that break the rules. Decisions are not arbitrary: we explain them where the law requires, and you can appeal a platform-level decision for free.
-- **Celeste is provided as it is.** We work hard on reliability, but we cannot promise perfect uptime or that nothing is ever lost. Keep your own copy of anything you cannot afford to lose.
-- **You must be at least 13** (older where your country requires it), and you are responsible for keeping your account secure.
-- **French & European law applies**, and nothing here takes away the consumer or data-protection rights the law guarantees you.
-
-Everything below is the detail behind these points.
+You keep what you post. We can remove what breaks the [Community Guidelines](./community_guidelines.md) or the law, and you can appeal. You must be at least 13. French law applies, and nothing below takes away a right the law gives you. The full text is what binds us both.
 
 ---
 
-Welcome to Celeste!
+These terms are the agreement between you and Celeste. You accept them by creating an account or by using our services. If you don't agree with them, don't use Celeste.
 
-These Terms of Service explain the legal agreement between you and Celeste and govern your access to and use of our services.
+"Celeste", "we" and "us" mean the team that runs Celeste. "You" means the person using it. If you use Celeste for an organization, you confirm that you may accept these terms for it, and "you" also means that organization.
 
-We have tried to make these Terms clear and understandable. Please read them carefully. They contain important information about your account, your content, the rights you give us so that we can operate the service, content moderation, account termination, appeals, paid features, and our respective responsibilities.
+"Services" means our websites, applications, APIs, gateways, voice servers, official clients and patchers, and the features that come with them.
 
-When we say **"Celeste," "we," "us," or "our,"** we mean the team operating the Celeste service.
-
-When we say **"you" or "your,"** we mean the person accessing or using Celeste. If you use Celeste on behalf of an organization, you confirm that you have authority to accept these Terms on its behalf, and “you” also refers to that organization.
-
-When we say **"services,"** we mean Celeste’s websites, applications, APIs, gateways, voice infrastructure, official clients, patchers, software, features, and related services.
-
-These Terms incorporate our [Privacy Policy](./privacy_policy.md), [Community Guidelines](./community_guidelines.md), [Vulnerability Disclosure Policy](./vulnerability_disclosure_policy.md), and any additional terms that we make available for a specific feature or service.
-
-If you use our APIs, developer tools, bots, applications, SDKs, or other developer services, our Developer Terms of Service and Developer Policy will also apply to that use once made available.
-
-If you purchase or receive a paid feature, supporter benefit, subscription, or other digital service, any additional terms displayed before the transaction also apply.
-
-By creating an account, accessing Celeste, or using our services, you agree to these Terms.
-
-If you do not agree, do not use Celeste.
-
-Nothing in these Terms limits any rights that cannot lawfully be waived, including mandatory consumer and data protection rights.
+The [Privacy Policy](./privacy_policy.md), the [Community Guidelines](./community_guidelines.md) and the [Vulnerability Disclosure Policy](./vulnerability_disclosure_policy.md) are part of these terms, along with any terms we show you for a specific feature. If you use our API or run a bot, the Developer Terms of Service and Developer Policy will apply too once they are published. If you buy or receive something paid, a supporter benefit or a subscription, the terms shown before the transaction also apply.
 
 ## Who we are
 
-Celeste is an independent real-time communication service accessible through `celeste.gg`.
+Celeste is an independent chat service at `celeste.gg`: servers, direct messages, group conversations, voice, bots and applications.
 
-Celeste allows users to communicate through text, media, voice, servers, direct messages, group conversations, bots, applications, and related features.
+It is not affiliated with, endorsed by, sponsored by or operated by Discord Inc. or its affiliates. When we mention Discord or compatibility with it, we are describing how the software works together and nothing else.
 
-Celeste is an independent service. It is not affiliated with, endorsed by, sponsored by, or operated by Discord Inc. or any of its affiliates.
+Celeste is published by a private person, on a non-professional basis. French law (article 1-1, II of law no. 2004-575 of June 21, 2004) lets such a publisher stay anonymous to the public, provided the host knows who they are and is named here. The host is OVH SAS, 2 rue Kellermann, 59100 Roubaix, France. Two of our machines are rented from IONOS Inc., 100 North 18th Street, Suite 400, Philadelphia, PA 19103, United States. Uploaded files are stored by Backblaze, Inc. in Amsterdam.
 
-References to Discord, Discord clients, or compatibility with another platform describe technical interoperability only. They do not imply any official, commercial, or legal relationship.
+Users can reach us at `contact@celeste.gg`, authorities at `legal@celeste.gg`. We read French and English.
 
 ## Age requirements and responsibility of parents and legal guardians
 
-You must be at least **13 years old** to use Celeste.
+You must be at least 13 to use Celeste. If your country asks for a higher age, that age applies to you. By creating an account you confirm that you are old enough. You may not create an account for someone who isn't.
 
-If the laws of your country require a higher minimum age to use an online communication service, that higher age applies to you.
+If you are not yet an adult where you live, read these terms with a parent or guardian. Where the law requires their agreement, you need it before using Celeste. When the law asks for parental authorization for a particular feature, that feature stays unavailable until we have it.
 
-Our services are not intended for children below the applicable minimum age. You may not create an account for someone who does not meet that requirement.
+If you are a parent or guardian and you let a minor use Celeste, you agree to help them understand these terms, the Community Guidelines, the privacy settings and the risks of talking to people online.
 
-By creating an account, you confirm that you meet the minimum age applicable to you.
+Some features, settings, public servers or content may be closed to minors, or have stricter defaults, depending on age and country.
 
-If you have not reached the age of legal majority where you live, your parent or legal guardian must review these Terms with you and agree to your use of Celeste where required by law.
+If we have good reason to believe that an account belongs to someone too young, we may restrict or close it, and we take reasonable steps to delete or protect its data.
 
-If you are a parent or legal guardian who allows a minor to use Celeste, you agree to help the minor understand these Terms, our Community Guidelines, the privacy controls available to them, and the risks associated with communicating with other people online.
-
-Where applicable law requires parental authorization for a particular feature or processing activity, that feature or activity may remain unavailable until the required authorization has been obtained.
-
-Certain features, settings, discovery options, communications, or categories of content may be unavailable to minors or may use more protective defaults based on age or location.
-
-If we reasonably believe that an account belongs to someone below the applicable minimum age, we may restrict or close the account and take reasonable steps to delete or protect the associated information.
-
-Our Community Guidelines contain additional rules designed to protect minors. Child sexual abuse, grooming, sexual solicitation of minors, sexual extortion, trafficking, and attempts to expose minors to adult sexual content are strictly prohibited.
+Child sexual abuse, grooming, sexual solicitation of minors, sexual extortion, trafficking, and exposing minors to adult sexual content are strictly prohibited. The rules are in [Protect children and teenagers](./community_guidelines.md#protect-children-and-teenagers).
 
 ## What you can expect from us
 
-Celeste provides services that allow users to communicate and create communities.
+We run a service for talking to people and building communities.
 
-Users can communicate through servers, direct messages, group conversations, text channels, voice channels, media, files, bots, applications, and other features that we may introduce.
+Servers are created and run by users. Their owners and administrators decide who is in, which channels, roles, permissions, bots and rules they have, and whether the server is public, within these terms and the Community Guidelines. Their rules can be stricter than ours. A ban, a removal or a role change inside a server is normally the decision of that server's team.
 
-Servers are spaces created and managed by users. Server owners and administrators control their server’s membership, channels, roles, permissions, moderation rules, bots, applications, and visibility, subject to these Terms and our Community Guidelines.
+Some results are made by a program: previews, thumbnails, search results, safety warnings, the sorting of spam. They can be wrong. Check them before you rely on one for something important.
 
-Server owners and administrators may establish rules that are stricter than Celeste’s platform-wide rules. A server-level ban, removal, role change, or moderation decision is generally controlled by that server’s own team rather than Celeste.
+Celeste is still being built. Some features are experimental, unfinished, limited to some people or places, or have technical limits. We may add, change, limit, replace or remove a feature where there is a reasonable need for it: improving the service, a technical limit, security or safety, the law, or keeping Celeste running. If a planned change seriously affects something you paid for, content you stored or ordinary use of the service, we make reasonable efforts to tell you beforehand. That may be impossible when we have to act at once because of an attack, serious abuse, a legal requirement, a provider that fails or another emergency.
 
-We may provide features that help users create, transform, organize, search, translate, transcribe, access, moderate, or share content.
-
-We may also provide automated tools that generate previews, thumbnails, captions, transcripts, translations, search results, content classifications, safety warnings, or other technical outputs.
-
-Automated outputs may contain errors. You should review them before relying on them for an important decision.
-
-Some features may be experimental, incomplete, limited to certain users, unavailable in some locations, or subject to technical limits.
-
-We are continually developing Celeste. We may add, modify, restrict, replace, or discontinue features where reasonably necessary to improve the service, respond to technical limitations, address security or safety risks, comply with the law, or keep Celeste sustainable.
-
-When a planned change materially affects a paid benefit, stored user content, or the ordinary use of the service, we will make reasonable efforts to provide advance notice.
-
-Advance notice may not be possible where immediate action is required because of an active security threat, serious abuse, legal requirement, provider failure, or emergency.
-
-Although Celeste aims to support compatibility with existing clients, bots, libraries, and applications, we do not guarantee identical behavior with Discord or any other platform.
-
-Undocumented behavior, external client updates, protocol changes, third-party restrictions, and technical differences may affect compatibility.
+We aim for compatibility with existing clients, bots and libraries. We don't guarantee that Celeste behaves exactly like Discord or any other platform. Undocumented behavior, client updates, protocol changes and restrictions set by others can break things.
 
 ## Your Celeste account
 
-You may need a Celeste account to access most of our services.
+Most of Celeste needs an account. Give accurate information when you create it and keep it reasonably up to date. Don't impersonate a person or an organization, claim an official status you don't have, or use information you have no right to use.
 
-When creating or maintaining an account, you must provide accurate information and keep your account information reasonably up to date.
+Protecting the account is up to you. Use a strong password that you use nowhere else, and keep your token, cookies, recovery codes and email account to yourself. Never share a token or session credentials, and never put them in public code, screenshots, logs, support requests or GitHub issues. If you think someone got into your account, tell us promptly.
 
-You must not impersonate another person or organization, falsely claim an official status, or use information that you are not authorized to use.
+When an account looks compromised, we may lock it for a while, end its sessions, restrict sensitive actions, ask for another check or require a new password. We make reasonable efforts to help you get it back. It may not work, especially if you no longer have the email address.
 
-You are responsible for taking reasonable steps to protect your account.
+You may not sell, buy, rent, lend, license, trade or transfer an account, username, token, badge, verification status, custom link or other unique identifier without our written permission.
 
-Use a strong and unique password. Protect your account token, session cookies, recovery codes, authentication credentials, and access to the email address associated with your account.
+We may change or take back a username or identifier where reasonably needed because of impersonation, fraud, a trademark dispute, a misleading claim of official status, a compromised account, a technical conflict or a serious safety problem. We tell you first where that is reasonable.
 
-Do not share account tokens or session credentials with anyone. Do not place them in public code, screenshots, logs, support requests, or GitHub issues.
+We may treat what is done from your signed-in account as authorized by you, unless we know or should know that it was compromised. You are responsible for what you knowingly authorize. You are not responsible just because someone got in despite reasonable precautions, or because of a security failure on our side.
 
-You should notify us promptly if you believe that your account has been compromised or accessed without authorization.
+## Content in Celeste's services
 
-If we detect signs of compromise, we may temporarily lock the account, invalidate sessions, restrict sensitive actions, request additional verification, or require a credential reset.
-
-We will make reasonable efforts to help recover a compromised account, but recovery may not always be possible, particularly if you no longer control the contact information associated with it.
-
-You may not sell, purchase, rent, lend, license, trade, sublicense, or transfer your account, username, token, badge, verification status, vanity identifier, or other unique account identifier without our written permission.
-
-We may change, reclaim, or remove a username or identifier where reasonably necessary to address impersonation, fraud, trademark disputes, misleading claims of official status, account compromise, technical conflicts, or serious safety concerns.
-
-Where reasonable, we will provide notice before reclaiming an identifier.
-
-We may assume that communications and actions originating from your authenticated account were authorized by you unless we know or reasonably should know that the account was compromised.
-
-You remain responsible for activity that you knowingly authorize. You are not responsible merely because an unauthorized person accessed your account despite reasonable precautions or because of a security failure attributable to Celeste.
-
-## Content in Celeste’s services
-
-Celeste contains content provided by users, content provided by Celeste, and content provided by third parties.
-
-Different rights and responsibilities apply to each category.
+Some content on Celeste comes from users, some from us, some from third parties. The rules differ.
 
 ### Your content
 
-When we say **"your content,"** we mean the content that you upload, send, stream, publish, create, or otherwise make available through Celeste.
+Your content is everything you upload, send, stream, publish or create here: messages, files, pictures, voice messages, streams, emojis, server and channel names, your profile, what your bots post, and so on.
 
-This may include messages, links, images, GIFs, emojis, stickers, audio, voice notes, videos, streams, documents, files, server names, channel names, roles, profiles, usernames, biographies, avatars, banners, bot output, application content, and other material.
+It stays yours. Using Celeste does not make us its owner.
 
-You are not required to submit content to Celeste.
-
-When you choose to submit content, you remain responsible for it.
-
-You confirm that you have the rights and permissions necessary to submit your content and to grant the license described in these Terms.
-
-Your content must comply with applicable law, these Terms, and our Community Guidelines.
-
-Your content remains yours. Celeste does not acquire ownership of your content merely because you use our services.
+Nobody has to post anything. What you do post is your responsibility: you confirm that you have the rights needed to post it and to give us the license below, and it must respect the law, these terms and the Community Guidelines.
 
 ### The permission you give us to use your content
 
-To provide, operate, secure, maintain, develop, and improve Celeste, you grant us a limited license to your content.
+To provide, operate, secure, maintain, develop and improve Celeste, we need a limited license to your content. It is worldwide, non-exclusive and free of charge. We can only sublicense it to the service providers and technical partners that help us run Celeste.
 
-This license is worldwide, non-exclusive, royalty-free, and sublicensable only to the service providers and technical partners that help us operate Celeste.
+With it we may host, store, copy, transmit, display, perform, cache, back up and technically process your content, and deliver it to the people you send it to. We may also adapt it where a feature reasonably needs that. In practice, we may:
 
-It allows us to host, store, reproduce, transmit, distribute to the recipients you select, display, perform, cache, back up, and technically process your content.
+* compress, resize, convert or re-encode pictures, sound and video;
+* make thumbnails, previews and waveforms;
+* index messages so that people who may read them can search them;
+* extract the technical information needed to display, sort, route or protect content;
+* check messages, links and files for spam, malware, abuse and other safety risks;
+* look at content for a report, an appeal, a security incident or a legal obligation;
+* make temporary copies, caches and backups;
+* show content through the features that you or your recipients choose to use.
 
-It also allows us to create technical or functional adaptations of your content where reasonably necessary to operate or provide a feature.
+If we ever offer captions, transcripts or translations, the license covers them too. They would be made by us or by a provider working for us, and the Privacy Policy would describe it first.
 
-For example, we may:
+The license exists so that Celeste and its features can work, stay secure and improve. It doesn't let us sell your private communications, build advertising profiles from your content, or train general-purpose AI models on your private content.
 
-* compress, resize, optimize, or reformat an image;
-* generate a thumbnail, preview, waveform, or media proxy;
-* encode, decode, compress, or transcode audio and video;
-* convert a file into a format supported by a user’s device;
-* generate captions, subtitles, transcripts, or translations;
-* index content so that authorized users can search for it;
-* extract limited technical information needed to display, classify, route, or secure content;
-* scan files, links, or messages for malware, spam, platform abuse, or other safety risks;
-* analyze content in connection with a report, appeal, security incident, or legal obligation;
-* create temporary copies, caches, and backups;
-* make content accessible through features that you or the authorized recipients choose to use.
+It ends when your content is permanently deleted from our systems. We may go on processing it only as far as reasonably necessary because:
 
-These permissions exist only so that Celeste and its features can function, remain secure, and improve.
+* copies remain for a time in backups or caches;
+* another user received it, kept it, quoted it, forwarded it, downloaded it or made it part of their own content;
+* the law requires us to keep it;
+* it is evidence for a report, an appeal, a safety matter, a fraud or security investigation, or legal proceedings;
+* it was anonymized or aggregated and no longer identifies you;
+* a deletion takes time to reach every system, despite reasonable efforts.
 
-They do not give us permission to sell your private communications, use your content to build advertising profiles, or train general-purpose artificial intelligence models on your private content.
-
-Translations, transcripts, captions, classifications, previews, search indexes, and other automatically generated outputs may be produced by Celeste or by service providers acting on our behalf. The relevant processing will be described in our Privacy Policy.
-
-The license ends when your content is permanently deleted from our systems, except where continued processing is reasonably necessary because:
-
-* temporary copies remain in backups or caches;
-* the content has already been shared with or retained by another user;
-* the content has been quoted, forwarded, downloaded, or incorporated into another person’s content;
-* retention is required by law;
-* evidence must be preserved for a report, appeal, safety matter, fraud investigation, security incident, or legal proceeding;
-* the content has been anonymized or aggregated so that it no longer identifies you;
-* deletion cannot immediately propagate through every technical system despite reasonable efforts.
-
-The license is transferable only as part of a legitimate transfer or continuation of the Celeste service and only subject to applicable law and the commitments made in these Terms and our Privacy Policy.
+We can only transfer this license along with the Celeste service itself, in a legitimate transfer or continuation of it, under the law and under what these terms and the Privacy Policy promise.
 
 ### Where your content may appear
 
-You control where you send or publish most of your content, but the visibility of content may also depend on server settings, channel permissions, invitations, integrations, bots, and decisions made by server owners or administrators.
+You choose where you post. Who sees it also depends on server settings, permissions, invitations, bots and integrations, and on the server's owners and administrators, and all of that can change. Some servers are private. Others are public: anyone can find them, and read their open channels without joining. Know where you are before you post.
 
-Some servers and spaces may be private or invitation-only. Others may be publicly discoverable or accessible through a public invitation.
-
-Permissions and visibility settings may change over time.
-
-Before posting, make sure that you understand the space, server, audience, and permissions involved.
-
-People who receive your content may save it, screenshot it, quote it, forward it, download it, report it, or share it outside Celeste.
-
-Celeste cannot guarantee that every copy held by another user will disappear when you delete the original content or your account.
-
-Do not submit content that you are not prepared for the intended recipients to receive.
+The people who receive your content can save it, screenshot it, quote it, forward it, download it, report it or share it outside Celeste. We can't guarantee that their copies disappear when you delete the original or your account. Don't send what you are not prepared for them to have.
 
 ### Removing or restricting your content
 
-We may remove, restrict, block, reduce the visibility of, or preserve your content where we reasonably believe that it:
+We may remove, restrict, block, make less visible or preserve content when we reasonably believe that it:
 
-* violates these Terms or our Community Guidelines;
-* violates applicable law;
-* infringes another person’s rights;
-* creates a material safety or security risk;
-* is connected to a compromised account;
+* breaks these terms or the Community Guidelines;
+* breaks the law or infringes someone's rights;
+* creates a material safety or security risk, or a serious risk for Celeste, its users or anyone else;
+* is linked to a compromised account;
 * interferes with the service;
-* must be restricted under a valid legal order;
-* creates a serious risk to Celeste, its users, or another person.
+* has to be restricted under a valid legal order.
 
-Where required by applicable law, we will provide the affected user with a clear explanation of the decision and information about available appeal options.
-
-We may delay or withhold information where disclosure would be unlawful, compromise an investigation, reveal confidential security information, expose another person to danger, or facilitate further abuse.
+You are told what we decided, why, and how to contest it, as described in [Content moderation and enforcement](#content-moderation-and-enforcement). We may delay or leave out information when giving it would be illegal, harm an investigation, reveal confidential security information, put someone in danger or help further abuse.
 
 ### Feedback
 
-We welcome ideas and feedback about Celeste.
+If you send us an idea, a correction or a feature request, we may use it without restriction, credit or payment. That permission is non-exclusive, worldwide, free, transferable, sublicensable, perpetual and irrevocable. It doesn't cover unrelated content, or information we agreed in writing to keep confidential.
 
-If you voluntarily send us a suggestion, idea, feature request, correction, or other feedback, you give us permission to use it without restriction, attribution, or payment.
+### Celeste's content
 
-This permission is non-exclusive, worldwide, royalty-free, transferable, sublicensable, perpetual, and irrevocable.
+Our software, designs, texts, artwork, interfaces, logos and branding stay ours. While you follow these terms, we give you a limited, personal, non-exclusive, non-transferable, non-sublicensable and revocable permission to use them, only to use the services as intended.
 
-It does not apply to unrelated content or confidential information that we have expressly agreed in writing to keep confidential.
+Don't use our name, logos or branding in a way that wrongly suggests that your product, server, bot, application, website, repository or service is official, endorsed, verified or run by Celeste. Separate brand guidelines or written permissions may apply to particular uses.
 
-### Celeste’s content
+### Other people's content
 
-Celeste’s services include content and materials created or owned by us, including our original software, designs, text, documentation, artwork, interfaces, logos, and branding.
+What other people post belongs to them. You may not use, copy, sell, distribute or exploit it without permission, unless the law lets you.
 
-We retain our intellectual property rights in that content.
+It doesn't necessarily reflect our views, and we don't endorse, verify or guarantee its accuracy, legality, safety or quality. You may come across things you find offensive or wrong. You can block people, leave a server, change your settings, or report what you think breaks our rules.
 
-Subject to these Terms, we give you a limited, personal, non-exclusive, non-transferable, non-sublicensable, and revocable permission to use Celeste’s content and official software solely to access and use the services for their intended purposes.
-
-You may not use Celeste’s name, logos, branding, or other identifying elements in a way that falsely suggests that your product, server, bot, application, website, repository, or service is official, endorsed, verified, or operated by Celeste.
-
-Separate brand guidelines or written permissions may apply to particular uses.
-
-### Other people’s content
-
-Celeste may give you access to content created by other users.
-
-That content belongs to its respective owner. You may not use, reproduce, sell, distribute, or exploit another person’s content without permission unless applicable law allows you to do so.
-
-Content submitted by users does not necessarily reflect the views of Celeste.
-
-We do not endorse, verify, or guarantee the accuracy, reliability, legality, safety, or quality of every piece of user content.
-
-You may encounter content that you consider offensive, inaccurate, objectionable, or inappropriate.
-
-You may block users, leave servers, adjust your settings, or report content that you believe violates our rules.
-
-Celeste cannot prevent every harmful or prohibited interaction before it occurs. We will, however, assess valid reports and take appropriate action where required by our policies or the law.
+We can't prevent every harmful act before it happens. We do assess valid reports, and we act where our rules or the law require it.
 
 ## Third-party services, bots, and applications
 
-Celeste may allow you to access or interact with third-party websites, bots, applications, integrations, plugins, libraries, content, or services.
+You can reach websites, bots, applications, integrations and other services through Celeste that we don't run. Using them is your choice. They have their own terms and privacy policies, and their developers are responsible for them. We don't control or guarantee their availability, security, content or handling of data. Being compatible with Celeste, or listed on it, is no endorsement.
 
-It is your choice whether to use them.
+Developers who use our API, tools or platform data must follow the Developer Terms of Service and Developer Policy once they are published.
 
-Third-party services are operated by their respective providers and are governed by their own terms and privacy policies.
-
-Celeste does not control or guarantee their availability, security, functionality, content, or data practices.
-
-The inclusion, compatibility, discovery, or availability of a third-party service does not mean that Celeste endorses it.
-
-Third-party developers and bot operators are responsible for their own services and conduct.
-
-Developers who use Celeste’s APIs, developer tools, platform data, or application features must comply with our Developer Terms of Service and Developer Policy once made available.
-
-We may restrict or remove access to a third-party service where it violates our policies, creates a material security or privacy risk, harms users, abuses the platform, or exposes Celeste to legal or operational risk.
+We may restrict or remove a third-party service that breaks our rules, creates a material security or privacy risk, harms users, abuses the platform, or exposes Celeste to legal or operational risk.
 
 ## Copyright and intellectual property complaints
 
-We respect the intellectual property rights of others and expect users to do the same.
+Don't knowingly use Celeste to infringe copyright, trademarks, database rights, trade secrets, publicity rights or other intellectual property rights.
 
-You must not knowingly use Celeste to infringe copyright, trademark, database rights, trade secrets, publicity rights, or other intellectual property rights.
+If your rights are infringed, you or your authorized representative can write to `legal@celeste.gg`. Say which work or right is concerned, where the content is, why it infringes your rights, how to contact you reliably, and state in good faith that what you say is accurate. We may ask for more when a complaint is incomplete or can't be assessed.
 
-A rights holder or authorized representative may send a sufficiently precise complaint to `legal@celeste.gg`.
-
-A complaint should identify the protected work or right, identify the allegedly infringing content and its location, explain the claimed infringement, provide reliable contact information, and include a good-faith statement that the information supplied is accurate.
-
-We may request additional information where a complaint is incomplete or cannot reasonably be assessed.
-
-We may remove or restrict content where a sufficiently precise and substantiated complaint demonstrates that the content infringes another person’s rights.
-
-Repeated or serious infringement may result in account restrictions or termination.
-
-Where appropriate, we may provide the affected user with information about the complaint and a reasonable opportunity to respond.
-
-A separate Copyright and Intellectual Property Policy may provide additional procedures.
+We may remove or restrict content when a complaint is precise and substantiated enough to show an infringement. Where appropriate, we tell the person concerned and give them a reasonable opportunity to answer. Repeated or serious infringement can lead to restrictions on the account, or to its closure. We may add a separate Copyright and Intellectual Property Policy with more detail.
 
 ## Restrictions on your use of Celeste
 
-You must use Celeste in accordance with these Terms, our Community Guidelines, any additional policies that apply to a feature, and all applicable laws.
+Follow these terms, the Community Guidelines, the rules of the feature you use, and the law. The Guidelines hold the detailed rules and apply to everything you do on Celeste, direct messages and bots included.
 
-Our Community Guidelines contain the detailed rules governing content and behavior across Celeste.
+You must not do any of the following, try to, or encourage or help someone else to:
 
-Those Guidelines apply to your content, conduct, servers, direct messages, profiles, bots, applications, and use of the platform.
+* Harm yourself or others through Celeste. This includes exploitation, grooming, credible threats, harassment, doxxing, sexual abuse, fraud, malicious impersonation, intimate images shared without consent, dangerous criminal activity, and trying to get into someone's account or private information.
+* Harm the service. This includes attacking, overloading, disrupting or exploiting our systems or trying to get into them, bypassing rate limits or security controls, spreading malware, stealing credentials, mass scraping, spamming, manipulating reports or metrics, and unauthorized automation that harms Celeste or its users.
+* Break the law or violate someone's rights through Celeste. This includes planning, facilitating, coordinating, advertising or committing illegal activity, and infringing intellectual property, privacy, personality, contractual or other protected rights.
+* Misuse our identity or our systems. Don't claim to be Celeste, impersonate staff, present a third-party service as official, sell unauthorized access, or abuse our reporting, appeals, support, payment or security processes.
 
-Fundamentally, do not do, attempt to do, encourage, or help another person to do any of the following:
+Security research that follows the Vulnerability Disclosure Policy is allowed. So are bots and applications that respect our developer rules, the technical limits and the law.
 
-* **Do not use Celeste to harm yourself or others.** This includes exploitation, grooming, credible threats, harassment, doxxing, sexual abuse, fraud, malicious impersonation, non-consensual intimate imagery, dangerous criminal activity, and attempts to obtain unauthorized access to another person’s account or private information.
+If you see something that breaks these rules, report it with the tools in the app.
 
-* **Do not use Celeste to harm the service.** This includes attacking, intentionally overloading, disrupting, exploiting, or attempting to gain unauthorized access to our systems; bypassing rate limits or security controls; spreading malware; stealing credentials; mass scraping; spamming; manipulating reports or platform metrics; or using unauthorized automation in a way that harms Celeste or its users.
-
-* **Do not use Celeste to violate the law or another person’s rights.** This includes using the service to plan, facilitate, coordinate, advertise, or commit illegal activity, or to infringe intellectual property, privacy, personality, contractual, or other legally protected rights.
-
-* **Do not misuse Celeste’s identity or systems.** Do not falsely claim to be Celeste, impersonate staff, misrepresent a third-party service as official, sell unauthorized access, or abuse our reporting, appeals, support, payment, or security processes.
-
-Legitimate security research conducted in accordance with our Vulnerability Disclosure Policy is not prohibited.
-
-Legitimate bots and applications are permitted where they comply with our developer rules, technical limits, and applicable law.
-
-If you believe that content or conduct violates these restrictions, please use the reporting tools made available through the service.
-
-Celeste is not an emergency service. You cannot contact police, medical services, firefighters, or other emergency responders through Celeste.
-
-If you or another person is in immediate danger, contact the appropriate local emergency service.
+Celeste is not an emergency service. You can't reach the police, an ambulance or the fire department through it. If someone is in immediate danger, call your local emergency number (112 in the EU).
 
 ## Content moderation and enforcement
 
-We want our rules and enforcement decisions to be understandable and proportionate.
+We don't generally screen messages before they are sent. We learn about problems from reports, from legal notices, from our own investigations and from automated systems.
 
-We do not generally pre-screen every user communication before it is sent.
+You can report a message, a person or a server from its menu in the app. Anyone, with or without an account, can also report illegal content by writing to `legal@celeste.gg`. Say where the content is, why you think it is illegal, your name and email address, and that you believe in good faith that what you say is accurate. Name and address aren't needed when the report is about sexual abuse of children. We confirm that we received your notice, then tell you what we decided and what you can do if you disagree. We assess every notice in a timely, diligent, objective and non-arbitrary way.
 
-We may receive reports from users or other parties, conduct our own investigations, respond to legal notices, and use automated systems to protect the service.
+A report made in the app sends us what you reported and some of the messages around it, as the Privacy Policy describes.
 
-Automated systems may be used to detect or prioritize spam, malicious files, suspicious account access, platform attacks, repeated abuse, unsafe links, rate-limit violations, and other conduct described in our policies.
+Automated systems look for spam, malicious files, unsafe links, suspicious sign-ins, attacks, repeated abuse and broken rate limits. They can sort content or activity so that it gets reviewed, or act before any person has looked: slow you down, end a session, put a message in the spam folder, or block an account that behaves like a spammer for a time and remove what it sent. You can contest such a decision, and a person will look at it.
 
-Automated systems may also classify content or activity so that it can be reviewed, restricted, routed, or prioritized.
+Depending on the case, we may warn, remove content, make it less visible, disable a feature, end sessions, restrict a bot or an application, limit a server, take it off the public list or remove it, suspend or close an account, prevent ban evasion, preserve evidence, and report to the authorities where the law requires or allows it. If we learn of something that makes us suspect a crime threatening someone's life or safety, the law obliges us to inform the authorities promptly.
 
-Some temporary technical restrictions, such as rate limits, session revocations, spam blocks, or automated safety holds, may be applied without prior human review.
+To choose, we look at how serious the conduct is, the harm done or possible, context, intent, repetition, past violations, whether minors or vulnerable people are involved, cooperation, our legal obligations and immediate risks. The response should be proportionate. Two cases that look alike can end differently when their context, severity or impact differs.
 
-Significant content or account enforcement decisions may involve human review, particularly where required by applicable law or where a user submits an eligible appeal.
+We may act at once and without notice when that is reasonably needed because of child exploitation, imminent physical danger, a security incident, a compromised account, destruction of evidence, large-scale spam or fraud, abuse of the infrastructure or a valid legal requirement.
 
-Our Community Guidelines explain the rules we enforce and may provide additional examples, exceptions, and context.
+When we restrict your content or your account, we tell you what we did, the facts behind it, the rule or law it rests on, where and for how long it applies when that matters, whether an automated system was involved, and how to contest it. You find this in the app under User Settings, Account Standing. If your account is suspended, sign in with your password and the page shows it. The law makes an exception for deceptive bulk commercial content. We may also leave out information when giving it would be illegal, weaken a security measure, reveal something confidential, put someone in danger, interfere with an investigation or help further abuse.
 
-Depending on the circumstances, we may issue a warning, remove content, restrict content visibility, disable a feature, revoke sessions, restrict a bot or application, limit server functionality, remove a server from discovery, suspend an account, terminate an account, prevent ban evasion, preserve relevant evidence, or make a report to a competent authority where required or permitted by law.
-
-When deciding what action is appropriate, we may consider the nature and severity of the conduct, actual or potential harm, context, intent, repetition, prior violations, the involvement of minors or vulnerable people, cooperation with an investigation, legal obligations, and immediate safety or security risks.
-
-Similar cases may lead to different outcomes where their context, severity, or impact differs.
-
-We may act immediately and without advance notice where reasonably necessary to address child exploitation, imminent physical danger, an active security incident, account compromise, evidence destruction, large-scale spam or fraud, infrastructure abuse, or a valid legal requirement.
-
-Where applicable law requires us to provide a statement of reasons, we will provide a clear and specific explanation of the restriction.
-
-That explanation may identify the action taken, the content or conduct involved, the applicable rule or legal basis, the territorial scope and duration of the restriction where relevant, whether automated systems materially contributed to the decision, and the available appeal options.
-
-We may withhold or limit information where disclosure would be unlawful, compromise a security measure, reveal confidential information, endanger another person, interfere with an investigation, or facilitate further abuse.
-
-Reports and notices concerning allegedly illegal content will be assessed in a timely, diligent, objective, and non-arbitrary manner.
-
-The reporting interface may transmit the reported content and a limited amount of relevant surrounding context where necessary to understand and assess the report, as described in the interface and our Privacy Policy.
-
-You must not knowingly submit false, manipulated, misleading, or abusive reports or appeals.
-
-An honest report that is ultimately rejected is not a violation.
+Don't knowingly send false, manipulated, misleading or abusive reports or appeals. An honest report that we end up rejecting breaks no rule.
 
 ## Term and termination
 
-These Terms begin when you first accept them or begin using Celeste and remain in effect until terminated.
+These terms start when you first accept them or first use Celeste, and last until one of us ends them.
 
-You may stop using Celeste at any time.
+You can stop at any time. To end the agreement, delete your account in User Settings and stop using the services. Disabling an account, or no longer using it, doesn't delete it. Before you delete it, export what you want to keep and hand over the servers, bots and applications that should go on: an account that owns a server can't be deleted. You have 14 days to change your mind by signing in again. Deletion can cost you access to messages, servers, purchases, supporter benefits, bots and applications. What we delete and what we keep is in the Privacy Policy.
 
-You may terminate this agreement by deleting your account through the available account settings and discontinuing use of the services.
+We may suspend or end some or all of your access when:
 
-Merely disabling an account or ceasing to use it does not necessarily delete the account or terminate this agreement.
-
-Before deleting your account, you should export any information you wish to retain and transfer ownership of any server, bot, or application that should continue operating.
-
-Account deletion may affect your access to messages, servers, purchases, supporter benefits, bots, and applications.
-
-The deletion and retention of personal data are described in our Privacy Policy.
-
-We may suspend or terminate some or all of your access where:
-
-* you violate these Terms, our Community Guidelines, or another applicable policy;
-* you encourage or help another person to violate them;
-* we are required to act by law, court order, or a competent authority;
-* we reasonably believe that restriction is necessary to prevent harm to users, Celeste, or another person;
-* your account is compromised or presents a material security risk;
+* you break these terms, the Community Guidelines or another policy that applies, or encourage or help someone to;
+* the law, a court or a competent authority requires it;
+* we reasonably believe it is needed to prevent harm to users, Celeste or anyone else;
+* your account is compromised or is a material security risk;
 * your conduct materially disrupts or abuses the service;
-* continuing to host an account, server, application, or content creates a material legal, technical, safety, or security risk that cannot reasonably be addressed through a less restrictive measure.
+* keeping an account, server, application or content creates a material legal, technical, safety or security risk that a lighter measure can't reasonably address.
 
-Where reasonable and legally permitted, we will provide advance notice or use a less restrictive measure before termination.
+Where it is reasonable and legal, we warn you first or use a lighter measure. Severe or urgent violations can mean immediate termination.
 
-Immediate termination may be appropriate for severe or urgent violations.
+We don't close accounts for inactivity alone. If that ever changes, we give reasonable notice and a chance to access or export your data first, unless a legal or security reason prevents it.
 
-Inactivity alone is not currently a reason for account termination.
-
-If Celeste introduces an inactivity policy in the future, we will provide reasonable advance notice and an opportunity to access or export available data before an inactive account is removed, except where a legal or security reason prevents this.
-
-When these Terms end, provisions that by their nature should continue will remain in effect. This includes provisions concerning intellectual property, licenses already exercised, feedback, liability, disputes, and any outstanding payment or legal obligations.
+What is meant to last goes on after these terms end: intellectual property, licenses already used, feedback, liability, disputes, and any payment or legal obligation still open.
 
 ## Appeals
 
-We value transparency and recognize that moderation decisions can be mistaken.
+We make mistakes. You can appeal any decision we take at platform level: an account suspended or closed, a server or an application restricted, content removed.
 
-You may appeal an eligible platform-level enforcement decision, including an account suspension, account termination, server restriction, application restriction, or content removal.
+Use the button in Account Standing, or write to `appeals@celeste.gg`. Tell us which account or content it is about, which decision, why you think it is wrong, and anything we may have missed. It is free, and you have at least six months from the day you were told of the decision.
 
-Appeals may be submitted through an available in-app process or by contacting `appeals@celeste.gg`.
+A person reviews the appeal. It is never decided only by the automated system that may have been behind the first decision. We handle appeals in a timely, diligent, objective and non-discriminatory way. The decision can be upheld, changed, reversed or sent back for further investigation.
 
-An appeal should identify the affected account or content, the decision being challenged, the reason you believe the decision was incorrect, and any relevant context or evidence that may have been missing.
+We may turn down repeated appeals about the same decision when they bring nothing materially new, unless the law requires another review. If you report mistaken identity, a compromised account or a material factual error, you can appeal however serious the violation is.
 
-Where the Digital Services Act or another applicable law provides a six-month internal complaint period, the appeal must remain available for at least six months from the date on which the decision was communicated.
-
-Appeals are free of charge.
-
-Eligible appeals are reviewed under the supervision of a qualified person and are not decided solely by the same automated system that may have contributed to the initial action.
-
-We will assess appeals in a timely, diligent, objective, and non-discriminatory manner.
-
-An appeal may result in the original decision being upheld, modified, reversed, or returned for further investigation.
-
-We may decline repeated appeals concerning the same decision where they provide no materially new information, unless applicable law requires further review.
-
-A person who reports mistaken identity, account compromise, or a material factual error may appeal even where the underlying violation is extremely serious.
+You can also go to court, before, during or after an appeal. If you think we don't respect the EU Digital Services Act, you can complain to the authority of your country. In France that is Arcom.
 
 ## Service changes, availability, and shutdown
 
-We work to make Celeste stable and reliable, but no online service can guarantee uninterrupted or error-free operation.
+We work to keep Celeste stable. No online service runs without interruption or error. There can be outages, latency, bugs, incompatibilities, corrupted data, providers that fail, attacks and maintenance. Your access also depends on your device, your connection and other things we don't control.
 
-Celeste may experience outages, latency, bugs, incompatibilities, data corruption, provider failures, attacks, maintenance periods, and other disruptions.
+We may suspend or restrict the service for a time for maintenance, repairs, upgrades, security, safety, legal compliance, capacity or operational reasons. We may also stop a feature, or all of Celeste.
 
-Your access may also depend on your device, internet connection, network provider, third-party clients, external services, and infrastructure outside our control.
+If we plan to shut down and it affects your stored data, we make reasonable efforts to tell you in advance and to give you a reasonable way to export it. That may not be possible after an emergency, a critical vulnerability, a legal order, the loss of our infrastructure, the insolvency of a provider, a destructive attack or something else outside our reasonable control.
 
-We may temporarily suspend or restrict a service for maintenance, repairs, upgrades, security, safety, legal compliance, capacity management, or operational reasons.
-
-We may also discontinue a feature or the entire service.
-
-If a planned shutdown materially affects stored user data, we will make reasonable efforts to provide advance notice and reasonable export options.
-
-Advance notice or complete export options may not be possible where a shutdown results from an emergency, critical vulnerability, legal order, infrastructure loss, insolvency of a provider, destructive attack, or circumstances outside our reasonable control.
-
-You should keep independent copies of content that you cannot afford to lose.
+Keep your own copy of anything you can't afford to lose.
 
 ## Services provided "as available"
 
-To the fullest extent permitted by applicable law, Celeste is provided on an **"as available"** basis.
+As far as the law allows, Celeste is provided "as available".
 
-We do not guarantee that the services will always be available, uninterrupted, secure, error-free, or compatible with every device, client, library, bot, or application.
+We don't guarantee that it will always be available, uninterrupted, secure, free of errors or compatible with every device, client, library, bot or application, that every feature will stay, or that a deleted item can be restored. We don't guarantee that content from users, third parties, automated tools, search, moderation systems or AI systems is accurate or reliable. Content being on Celeste doesn't mean that we endorse it.
 
-We do not guarantee that every feature will remain available or that every deleted item can be restored.
-
-We do not guarantee the accuracy or reliability of content provided by users, third parties, automated tools, translations, transcripts, search systems, moderation classifiers, or artificial intelligence systems.
-
-Celeste does not endorse user content merely because it is accessible through the service.
-
-Nothing in this section excludes a statutory warranty, conformity obligation, duty of reasonable care and skill, or consumer remedy that cannot lawfully be excluded or limited.
+This section removes no legal warranty, conformity obligation, duty of reasonable care and skill, or consumer remedy that the law doesn't let us exclude or limit.
 
 ## Limitation of liability
 
-Nothing in these Terms excludes or limits liability where doing so would be unlawful.
+Nothing in these terms excludes or limits liability where that would be illegal. This covers fraud, intentional misconduct, gross negligence where applicable, death or personal injury caused by negligence, violation of mandatory data protection obligations and breach of mandatory consumer rights. Where the law doesn't allow an exclusion or a limit, ours goes only as far as the law permits.
 
-This includes liability that cannot be excluded for fraud, intentional misconduct, gross negligence where applicable, death or personal injury caused by negligence, violation of mandatory data protection obligations, or breach of mandatory consumer rights.
+Within those bounds, we answer only for losses that are a reasonably foreseeable result of our failure to use reasonable care and skill, or of our material breach of these terms.
 
-Where applicable law does not allow a particular exclusion or limitation, Celeste’s responsibility is limited only to the extent permitted by that law.
+As far as the law allows, we don't answer for indirect, incidental, special, exemplary, punitive or consequential losses, such as lost profit, revenue, business opportunity, goodwill, expected savings, data or access.
 
-Subject to those protections, Celeste is responsible only for losses that are a reasonably foreseeable result of our failure to exercise reasonable care and skill or our material breach of these Terms.
+We are not responsible for:
 
-To the fullest extent permitted by law, Celeste is not responsible for indirect, incidental, special, exemplary, punitive, or consequential losses.
-
-This may include loss of profit, revenue, business opportunity, goodwill, expected savings, data, or access, except where such loss cannot lawfully be excluded.
-
-Celeste is not responsible for:
-
-* content or conduct of users, whether occurring online or offline;
-* third-party bots, applications, websites, clients, integrations, or services;
-* actions taken by server owners or moderators within their own servers;
-* losses caused by your disclosure of credentials or use of untrusted software;
-* an inability to recover content that you did not independently back up;
-* compatibility failures caused by external clients, protocols, software, or third-party changes;
+* what users say or do, online or offline;
+* third-party bots, applications, websites, clients, integrations or services;
+* what server owners and moderators do in their own servers;
+* losses caused by your giving away credentials or using untrusted software;
+* content that can't be recovered and that you didn't back up yourself;
+* compatibility problems caused by external clients, protocols, software or changes made by others;
 * events outside our reasonable control.
 
-Celeste remains responsible for direct harm caused by our own breach of obligations that cannot lawfully be excluded.
-
-Nothing in these Terms requires a consumer to waive mandatory rights available under the law of their country of residence.
+We remain responsible for direct harm caused by our own breach of obligations that can't legally be excluded. Consumers keep every mandatory right they have under the law of the country where they live.
 
 ## Business and organizational users
 
-If you use Celeste primarily for a trade, profession, business, public authority, or organization, you confirm that you are authorized to act on behalf of that entity.
+If you use Celeste mainly for a business, a profession, a public authority or an organization, you confirm that you may act for it.
 
-To the extent permitted by law, a business or organizational user is responsible for claims brought by a third party that directly result from that user’s unlawful content, intentional misconduct, material violation of these Terms, or infringement of another person’s rights.
+As far as the law allows, such a user answers for claims brought by third parties that directly result from its unlawful content, intentional misconduct, material violation of these terms or infringement of someone's rights. This doesn't apply to the extent that the claim comes from our own breach, negligence, unlawful conduct or unauthorized change to the user's content.
 
-That responsibility does not apply to the extent that a claim results from Celeste’s own breach, negligence, unlawful conduct, or unauthorized modification of the user’s content.
-
-Additional developer, commercial, or organizational terms may apply to APIs, applications, integrations, paid services, or professional uses.
+Other developer, commercial or organizational terms may apply to APIs, applications, integrations, paid services or professional uses.
 
 ## Governing law and resolving disputes
 
-These Terms are governed by French law.
+French law governs these terms. If you are a consumer, you also keep the mandatory protections of the country where you live.
 
-If you are a consumer, this choice of law does not deprive you of any mandatory protections available under the law of the country where you live.
+If something is wrong, please write to `legal@celeste.gg` first. We will make a good-faith effort to understand the problem and find a reasonable solution. If that fails, you or we may use the remedies the law gives. Consumers can go to any court that has jurisdiction, including the courts of the place where they live when that right applies.
 
-If you have a concern about Celeste, please contact us first at legal@celeste.gg. We will make a good-faith effort to understand the issue and find a reasonable solution.
-
-If the issue cannot be resolved informally, either you or Celeste may use the legal remedies available under applicable law.
-
-Consumers retain the right to bring a claim before any court that has jurisdiction under applicable law, including the courts of their place of residence where that right applies.
-
-Nothing in these Terms prevents you from contacting a competent court, regulator, data protection authority, consumer-protection body, or other authority where you have the legal right to do so.
+You can contact a court, a regulator, a data protection authority, a consumer protection body or any other authority whenever the law gives you that right.
 
 ## Changes to these Terms
 
-Celeste will evolve, and these Terms may need to change.
+These terms may change as Celeste does.
 
-When we make a material change, we will make reasonable efforts to publish the updated version, identify its effective date, explain the most important changes, and notify affected users through the service or another normal communication channel.
+When a change matters, we publish the new version with its effective date, explain what changed, and tell the users concerned in the app or by another usual channel. We may ask you to accept the new version expressly.
 
-Where appropriate, we may ask you to expressly accept a materially updated version.
+A change can take effect immediately when that is reasonably needed because of a new legal requirement, an urgent safety or security risk or serious abuse, or when it benefits users without reducing their rights.
 
-We may make an immediate change where reasonably necessary to comply with a new legal requirement, respond to an urgent safety or security risk, prevent serious abuse, or introduce a change that benefits users without reducing their rights.
+If you don't agree with a new version, you can stop using Celeste and delete your account before it takes effect. Using Celeste after that date counts as acceptance where the law recognizes that form of acceptance.
 
-If you do not agree to an updated version, you may stop using Celeste and delete your account before the updated Terms take effect.
-
-Continued use after the effective date constitutes acceptance where that form of acceptance is valid under applicable law.
-
-The version published through Celeste’s official legal pages is the current version.
-
-The public Git history may be used to show how the document changed over time, but it does not replace notifications or acceptance mechanisms required by law.
+The version on our official legal pages is the current one. The public Git history shows how the text changed. It doesn't replace a notice or an acceptance that the law requires.
 
 ## More important terms
 
-These Terms and the policies expressly incorporated into them form the agreement governing your use of Celeste.
+These terms and the policies they include are the whole agreement about your use of Celeste. They replace earlier terms and understandings on the same subject.
 
-They replace prior terms or understandings concerning the same subject.
+If the terms of a feature conflict with these, they win for that feature only, and only on the point of conflict. The Privacy Policy decides on personal data, the Community Guidelines hold the detailed rules on content and behavior, the Developer Terms of Service and Developer Policy cover APIs, bots, applications, developer tools and platform data where they apply, and the Vulnerability Disclosure Policy covers authorized security research.
 
-If a feature-specific term conflicts with these Terms, the feature-specific term controls only for that feature and only to the extent of the conflict.
+If a provision turns out to be invalid or unenforceable, the others stay in force, and that one is limited or interpreted only as far as needed to make it lawful. If we don't enforce something right away, we can still do it later.
 
-The Privacy Policy controls matters specifically concerning the processing of personal data.
+You may not transfer your rights or obligations under these terms without our written permission. We may transfer these terms as part of a legitimate continuation, reorganization, financing or transfer of Celeste, provided that the law is respected and users are told where required.
 
-The Community Guidelines provide the detailed rules concerning content and behavior.
+Headings are there for convenience and don't limit what a provision means. "Including" and "for example" introduce examples, never a full list. Electronic messages, notices and acceptances count as written where the law allows it.
 
-The Developer Terms of Service and Developer Policy control the use of APIs, bots, applications, developer tools, and platform data where applicable.
-
-The Vulnerability Disclosure Policy controls authorized security research.
-
-If any provision of these Terms is found invalid or unenforceable, the remaining provisions remain effective.
-
-An invalid provision will be limited or interpreted only as much as necessary to make it lawful and enforceable.
-
-If we do not enforce a provision immediately, that does not waive our right to enforce it later.
-
-You may not transfer your rights or obligations under these Terms without our written permission.
-
-We may transfer these Terms as part of a legitimate continuation, reorganization, financing, or transfer of the Celeste service, provided that applicable law is respected and users receive appropriate notice where required.
-
-Headings are provided for convenience and do not limit the meaning of a provision.
-
-Words such as "including" and "for example" introduce examples and do not create an exhaustive list.
-
-Electronic communications, notices, and acceptances may satisfy writing requirements to the extent permitted by applicable law.
-
-Translations of these Terms may be provided for convenience and accessibility.
-
-Where legally permitted, the English version is the reference version if translations conflict. This does not limit mandatory protections concerning language, transparency, contractual interpretation, or consumer rights.
+We may offer translations. If one conflicts with the English version, the English version prevails where the law permits. That limits no mandatory protection about language, transparency, the interpretation of contracts or consumer rights.
 
 ## Contacting Celeste
 
-Please use the appropriate channel so that your request can be handled correctly.
+| For | Write to |
+| --- | --- |
+| A question about Celeste | `contact@celeste.gg` |
+| Legal notices, authorities, intellectual property, formal content reports | `legal@celeste.gg` |
+| Appeals | `appeals@celeste.gg` |
+| Privacy and personal data | `privacy@celeste.gg` |
+| Security vulnerabilities, following the [policy](./vulnerability_disclosure_policy.md) | `security@celeste.gg` |
+| Ordinary bugs: product, compatibility, API, gateway, client | the [public issue tracker](https://github.com/vbxq/celeste/issues) |
 
-For legal notices, intellectual property complaints, and formal content reports, contact `legal@celeste.gg`.
-
-For appeals, contact `appeals@celeste.gg`.
-
-For privacy and personal data requests, contact `privacy@celeste.gg`.
-
-For security vulnerabilities, contact `security@celeste.gg` and follow our Vulnerability Disclosure Policy.
-
-For ordinary product, compatibility, API, gateway, and client bugs that do not involve a security issue, use the public Celeste GitHub issue tracker.
-
-Do not send passwords, complete account tokens, session cookies, recovery codes, private keys, or unnecessary personal data by email or in a public report.
+Never send a password, a full token, a session cookie, a recovery code, a private key or personal data we don't need, by email or in a public report.
