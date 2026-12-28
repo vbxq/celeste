@@ -226,7 +226,7 @@ We make mistakes. You can appeal any decision we take at platform level: an acco
 
 Use the button in Account Standing, or write to `appeals@celeste.gg`. Tell us which account or content it is about, which decision, why you think it is wrong, and anything we may have missed. It is free, and you have at least six months from the day you were told of the decision.
 
-A person reviews the appeal. It is never decided only by the automated system that may have been behind the first decision. We handle appeals in a timely, diligent, objective and non-discriminatory way. The decision can be upheld, changed, reversed or sent back for further investigation.
+A qualified person reviews the appeal. It is never decided only by the automated system that may have been behind the first decision. We handle appeals in a timely, diligent, objective and non-discriminatory way. The decision can be upheld, changed, reversed or sent back for further investigation.
 
 We may turn down repeated appeals about the same decision when they bring nothing materially new, unless the law requires another review. If you report mistaken identity, a compromised account or a material factual error, you can appeal however serious the violation is.
 

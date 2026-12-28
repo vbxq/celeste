@@ -105,7 +105,7 @@ Content that presents child sexual abuse as acceptable, harmless, desirable or n
 
 There is no exception for art, fiction, humor or private messages.
 
-When we become aware of suspected child sexual abuse material or grooming, we may remove the content, suspend the accounts, preserve the necessary evidence, and report it to the authorities or to authorized child-protection organizations where the law requires or permits it.
+When we become aware of suspected child sexual abuse material or grooming, we may remove the content, suspend the accounts and preserve the necessary evidence. We report child sexual abuse material to the authorities, and we may also report to authorized child-protection organizations where the law requires or permits it.
 
 ### 11. Do not groom, sexually solicit, or exploit a minor
 

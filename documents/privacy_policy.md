@@ -79,7 +79,7 @@ We don't scan files for viruses today. Look at what you download before you open
 
 ### Reports, appeals, and moderation information
 
-When you report something, we receive what you reported, your reason, and context. For a message, that is up to 100 messages around it, with their files, and the profile of its author. For a person, it is their profile and up to 50 of the latest messages they sent you in your direct messages. For a server, it is its name, description and pictures. The person you report isn't told who reported them.
+When you report something, we receive what you reported, your reason, and context. For a message, that is up to 100 messages around it, with their files, and the profile of its author. For a person, it is their profile and up to 50 of the latest messages they sent you in your direct messages. For a server, it is its name, description and pictures. The report window should tell you about this context before you send it. The person you report isn't told who reported them.
 
 We also keep what you send with a report or an appeal, and our record of the case: decisions, warnings, restrictions, suspensions, terminations, appeals, notes of the person who handled it, evidence. Only the people who need it to investigate, review, secure or legally handle the matter may use it.
 
@@ -316,7 +316,7 @@ We keep your account until you delete it. We may check from time to time whether
 
 ## How we protect your information
 
-We use technical and organizational measures against unauthorized access, loss, alteration, disclosure and destruction. Depending on the data and the systems, they include access controls, protection of credentials, restricted administrative permissions, hashed passwords, encrypted backups, rate limits, abuse detection, and security testing and reviews, which we do regularly.
+We use technical and organizational measures against unauthorized access, loss, alteration, disclosure and destruction. Depending on the data and the systems, they include access controls, protection of credentials, restricted administrative permissions, hashed passwords, encrypted backups, rate limits, abuse detection, and security testing and reviews. We review these measures regularly and update them as the service, the known risks, the technology and the law change.
 
 Messages are stored in a form our servers can read. The people who run Celeste have the technical means to open any conversation, private ones included. They may do so only for a specific operational, security, safety, support or legal reason, such as a report, an attack or a legal order. Opening a private conversation out of curiosity or for personal reasons is forbidden.
 
