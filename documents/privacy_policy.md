@@ -1,6 +1,6 @@
 # Celeste Privacy Policy
 
-**Effective: January 15, 2027**  
+**Effective: December 28, 2026**  
 **Last updated: December 28, 2026**
 
 ## The short version
@@ -17,7 +17,7 @@ For anything about your data, write to `privacy@celeste.gg`.
 
 ## Our approach to privacy
 
-Celeste is paid for by voluntary support and optional subscriptions.
+Celeste is free. Nothing is sold on it, your data included.
 
 We don't sell or rent personal data. We don't share it for behavioral advertising across services, and we show no third-party behavioral ads. We don't profile you for advertisers. We don't use your private messages, media, calls or other private content to train general-purpose AI models.
 
@@ -53,7 +53,7 @@ This serves the minimum age, settings that fit your age, access to adult content
 
 You can add an avatar, a banner, a biography, pronouns, a custom status, decorations and effects, and link accounts you have elsewhere.
 
-We also process what you set up on Celeste: friends, pending requests, blocks, notes about people, servers, channels, roles, permissions, subscriptions and notification settings.
+We also process what you set up on Celeste: friends, pending requests, blocks, notes about people, servers, channels, roles, permissions and notification settings.
 
 Others can see part of your profile, depending on your settings, the servers you share and the permissions chosen by their owners.
 
@@ -95,9 +95,7 @@ Bug reports on GitHub are public. Before posting one, remove personal data, toke
 
 ### Payment and supporter information
 
-Payments and supporter subscriptions go through Patreon or another payment provider, which collects what a payment needs (name, billing details, payment method, taxes, transaction) under its own policy. We don't ordinarily receive or store your full card details.
-
-We may receive what we need to give you your benefits: your identifier there, the Celeste account it belongs to, your tier, the status of the subscription and of the transaction, renewal or cancellation dates, and the billing or tax details that administration or the law requires.
+Nothing is sold on Celeste, so we hold no payment information. If that ever changes, this page will first say who handles the payments, what they collect and what we receive. We would not ordinarily receive or store your full card details.
 
 ### Developer and application information
 
@@ -135,7 +133,7 @@ Others give us information about you when they message or mention you, invite yo
 
 If you link an account from another service, we receive what you authorize it to share, such as your name there. The page where you link it should tell you what that is and what it is for.
 
-Hosting, payment, email and security providers, and application developers, may also send us limited information as part of their work.
+Hosting and security providers, and application developers, may also send us limited information as part of their work.
 
 ### Information received from authorities and trusted reporters
 
@@ -147,7 +145,7 @@ The law asks for a reason for each use. Ours are the contract between us (the Te
 
 ### Providing the Celeste service
 
-We use account, content, connection, social and usage information to create your account and run the features you use: sending messages, keeping your history in sync, showing profiles, running servers and permissions, delivering files, connecting calls, running bots, search, processing media, supporter benefits.
+We use account, content, connection, social and usage information to create your account and run the features you use: sending messages, keeping your history in sync, showing profiles, running servers and permissions, delivering files, connecting calls, running bots, search and processing media.
 
 Reason: the contract. You don't have to give us this information, but without what an account, a connection and a message need, we can't provide the service.
 
@@ -179,9 +177,7 @@ Reason: the contract, or our legitimate interest in helping users and maintainin
 
 ### Processing payments and supporter benefits
 
-We use limited subscription and transaction information to check your status, provide benefits, handle cancellations and payment problems, prevent fraud and meet accounting or legal duties.
-
-Reason: the contract, legal obligations, and our legitimate interest in managing voluntary support.
+There are none today. If there ever are, we will describe here what we use and the legal reason for it before the first payment.
 
 ### Improving reliability and performance
 
@@ -191,7 +187,7 @@ Reason: our legitimate interest in maintaining and improving Celeste.
 
 ### Communicating with you
 
-We write to you about your account and the service: verification, password resets, security alerts, moderation notices, appeal decisions, privacy answers, purchase confirmations, important changes to the service or to our legal texts.
+We write to you about your account and the service: verification, password resets, security alerts, moderation notices, appeal decisions, privacy answers, important changes to the service or to our legal texts.
 
 Reason: the contract, security, or a legal obligation.
 
@@ -242,7 +238,6 @@ These companies work for us or receive data because of a feature. Those that wor
 | Google (Firebase) | Notifications on Android | Your phone's notification identifier, and the text shown in the notification: who wrote, where, the message | Worldwide |
 | hCaptcha | Checking, in some cases, that a person and not a program is signing up or joining a server | IP address and what the check observes in your browser | United States and elsewhere |
 | Klipy | GIF search | The words you search and a code in place of your account. The pictures come straight from Klipy, which sees your IP address and handles it under its [own policy](https://klipy.com/support/privacy-policy) | United States |
-| Patreon or another payment provider | Supporter subscriptions | Billing, transaction, account and subscription details | United States or elsewhere |
 
 Some companies receive your IP address because your device contacts them directly. GitHub hosts our applications and our bug tracker. The desktop installer downloads the original program from Discord, and the Android installer downloads it from a mirror we don't run. A video from another site is loaded from that site when you play it. If you link Steam, GitHub or Spotify, you sign in with them.
 
@@ -292,12 +287,12 @@ We keep personal data only as long as reasonably necessary for the purposes on t
 | A server's audit log | 90 days |
 | Reports | 12 months after we decide, 24 months if we never did |
 | Sanctions and appeals | Two or three years depending on the rule, permanently for bans that are permanent. Erased with the account, except in the cases below |
+| Our journal of what staff do | As long as needed to show who did what. What it says about you is emptied when your account is erased |
 | Child abuse, serious safety, fraud or security cases | As long as reasonably necessary to protect users, enforce a continuing restriction, keep evidence or follow the law |
 | Emails you send us | Up to two years after your request is closed |
 | Requests about your data | As long as needed to show that we complied and to handle legal claims, ordinarily five years at most after closing |
 | Identity documents sent to verify a request | Deleted once verification is done, ordinarily within 30 days |
 | The copy of your data you asked for | 30 days |
-| Supporter and payment records | As long as the subscription, then as long as accounting, tax, fraud-prevention or consumer law requires |
 | Vulnerability reports | As long as needed to investigate, fix, document and defend the security of the service |
 
 We may delete earlier what is no longer needed. We may keep something longer when the law or a valid order requires it, or because of an unresolved dispute, an active security incident, a continuing risk of ban evasion or a serious safety investigation. What we keep but no longer use may be moved to an archive that fewer people can open.
@@ -306,7 +301,7 @@ We may delete earlier what is no longer needed. We may keep something longer whe
 
 Go to User Settings, Account, Delete Account. If you own servers, first give them to someone or delete them.
 
-For 14 days you can come back by signing in. After that we erase or anonymize what identifies you: name, email, password, sessions, devices, addresses, settings, friends, notes, purchases. Your messages stay in their conversations under "Deleted User", next to a number, because they are part of other people's history too. Delete the ones you don't want to leave before you go, or write to us. We can't delete what someone else downloaded, quoted, forwarded or saved.
+For 14 days you can come back by signing in. After that we erase or anonymize what identifies you: name, email, password, sessions, devices, addresses, settings, friends, notes, items from the shop. Your messages stay in their conversations under "Deleted User", next to a number, because they are part of other people's history too. Delete the ones you don't want to leave before you go, or write to us. We can't delete what someone else downloaded, quoted, forwarded or saved.
 
 Backups forget you within 90 days.
 
@@ -318,7 +313,7 @@ We keep your account until you delete it. We may check from time to time whether
 
 We use technical and organizational measures against unauthorized access, loss, alteration, disclosure and destruction. Depending on the data and the systems, they include access controls, protection of credentials, restricted administrative permissions, hashed passwords, encrypted backups, rate limits, abuse detection, and security testing and reviews. We review these measures regularly and update them as the service, the known risks, the technology and the law change.
 
-Messages are stored in a form our servers can read. The people who run Celeste have the technical means to open any conversation, private ones included. They may do so only for a specific operational, security, safety, support or legal reason, such as a report, an attack or a legal order. Opening a private conversation out of curiosity or for personal reasons is forbidden.
+Messages are stored in a form our servers can read. The people who run Celeste have the technical means to open any conversation, private ones included. They may do so only for a specific operational, security, safety, support or legal reason, such as a report, an attack or a legal order. Opening a private conversation out of curiosity or for personal reasons is forbidden. The sanctions staff take and the changes they make are recorded in a journal.
 
 No online service removes every risk. You can help by using a strong password you use nowhere else, turning on two-factor authentication, protecting your email account, avoiding untrusted clients, plugins and modifications, and never sharing your password, token, session credentials or recovery codes.
 
@@ -392,7 +387,7 @@ Our databases and main servers are in France, at OVHcloud. Uploaded files are st
 
 Two of our servers are in the United States, at IONOS. One runs the staff panel, so what staff open there, a reported message for example, passes through it. The other carries calls, reads the links people post to make previews, and converts pictures and videos.
 
-Cloudflare works worldwide: a request or a cached copy of a file can be handled near the person who asked for it. Google, hCaptcha, Klipy, Backblaze, payment providers and the services you link may also process limited data outside the European Economic Area.
+Cloudflare works worldwide: a request or a cached copy of a file can be handled near the person who asked for it. Google, hCaptcha, Klipy, Backblaze and the services you link may also process limited data outside the European Economic Area.
 
 We try to send a provider only what its task needs. EU law allows these transfers when the company is certified under the EU-U.S. Data Privacy Framework, or under the standard contractual clauses of the European Commission. Write to `privacy@celeste.gg` to know which one covers a transfer and to get a copy of the safeguards.
 
@@ -410,7 +405,7 @@ We may process limited data about people who have no account: someone mentioned 
 
 ## Changes to this Privacy Policy
 
-We may update this page when Celeste, our providers, our features or the law change. When a change matters, we publish the new version with its effective date, sum up what changed, and tell the users concerned in the app or by another usual channel. If a new feature processes data in a materially different way, we may explain it when you turn it on.
+We may update this page when Celeste, our providers, our features or the law change. When a change matters, we publish the new version with its effective date, sum up what changed, and make reasonable efforts to tell the users concerned in the app or by another usual channel. If a new feature processes data in a materially different way, we may explain it when you turn it on.
 
 The public Git history shows how this page changed. It doesn't replace a notice or a consent that the law requires.
 

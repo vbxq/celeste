@@ -68,7 +68,6 @@ Don't spam endpoints, flood the gateway or mass-create objects. If a route seems
 - Security issues: `security@celeste.gg`
 - Reports about people or content: Report in the app, or `legal@celeste.gg`
 - Bans and appeals: Account Standing in the app, or `appeals@celeste.gg`
-- Billing and Patreon: Patreon
 - Feature requests: the [roadmap](https://github.com/vbxq/celeste/issues/33)
 
 We can't fix bugs that come from third-party bots, client mods such as Vencord, BetterDiscord or OpenAsar, or unstable networks, VPNs and proxies.

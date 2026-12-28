@@ -1,6 +1,6 @@
 # Celeste Community Guidelines
 
-**Effective: January 15, 2027**  
+**Effective: December 28, 2026**  
 **Last updated: December 28, 2026**
 
 ## The short version

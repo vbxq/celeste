@@ -1,6 +1,6 @@
 # Celeste Terms of Service
 
-**Effective: January 15, 2027**  
+**Effective: December 28, 2026**  
 **Last updated: December 28, 2026**
 
 ## The short version
@@ -15,7 +15,7 @@ These terms are the agreement between you and Celeste. You accept them by creati
 
 "Services" means our websites, applications, APIs, gateways, voice servers, official clients and patchers, and the features that come with them.
 
-The [Privacy Policy](./privacy_policy.md), the [Community Guidelines](./community_guidelines.md) and the [Vulnerability Disclosure Policy](./vulnerability_disclosure_policy.md) are part of these terms, along with any terms we show you for a specific feature. If you use our API or run a bot, the Developer Terms of Service and Developer Policy will apply too once they are published. If you buy or receive something paid, a supporter benefit or a subscription, the terms shown before the transaction also apply.
+The [Privacy Policy](./privacy_policy.md), the [Community Guidelines](./community_guidelines.md) and the [Vulnerability Disclosure Policy](./vulnerability_disclosure_policy.md) are part of these terms, along with any terms we show you for a specific feature. If you use our API or run a bot, the Developer Terms of Service and Developer Policy will apply too once they are published. Nothing is sold on Celeste. If that ever changes, the terms shown before a transaction will also apply.
 
 ## Who we are
 
@@ -49,7 +49,7 @@ Servers are created and run by users. Their owners and administrators decide who
 
 Some results are made by a program: previews, thumbnails, search results, safety warnings, the sorting of spam. They can be wrong. Check them before you rely on one for something important.
 
-Celeste is still being built. Some features are experimental, unfinished, limited to some people or places, or have technical limits. We may add, change, limit, replace or remove a feature where there is a reasonable need for it: improving the service, a technical limit, security or safety, the law, or keeping Celeste running. If a planned change seriously affects something you paid for, content you stored or ordinary use of the service, we make reasonable efforts to tell you beforehand. That may be impossible when we have to act at once because of an attack, serious abuse, a legal requirement, a provider that fails or another emergency.
+Celeste is in alpha. Some features are experimental, unfinished, limited to some people or places, or have technical limits. We may add, change, limit, replace or remove a feature where there is a reasonable need for it: improving the service, a technical limit, security or safety, the law, or keeping Celeste running. If a planned change seriously affects content you stored or ordinary use of the service, we make reasonable efforts to tell you beforehand. That may be impossible when we have to act at once because of an attack, serious abuse, a legal requirement, a provider that fails or another emergency.
 
 We aim for compatibility with existing clients, bots and libraries. We don't guarantee that Celeste behaves exactly like Discord or any other platform. Undocumented behavior, client updates, protocol changes and restrictions set by others can break things.
 
@@ -171,7 +171,7 @@ You must not do any of the following, try to, or encourage or help someone else 
 * Harm yourself or others through Celeste. This includes exploitation, grooming, credible threats, harassment, doxxing, sexual abuse, fraud, malicious impersonation, intimate images shared without consent, dangerous criminal activity, and trying to get into someone's account or private information.
 * Harm the service. This includes attacking, overloading, disrupting or exploiting our systems or trying to get into them, bypassing rate limits or security controls, spreading malware, stealing credentials, mass scraping, spamming, manipulating reports or metrics, and unauthorized automation that harms Celeste or its users.
 * Break the law or violate someone's rights through Celeste. This includes planning, facilitating, coordinating, advertising or committing illegal activity, and infringing intellectual property, privacy, personality, contractual or other protected rights.
-* Misuse our identity or our systems. Don't claim to be Celeste, impersonate staff, present a third-party service as official, sell unauthorized access, or abuse our reporting, appeals, support, payment or security processes.
+* Misuse our identity or our systems. Don't claim to be Celeste, impersonate staff, present a third-party service as official, sell unauthorized access, or abuse our reporting, appeals, support or security processes.
 
 Security research that follows the Vulnerability Disclosure Policy is allowed. So are bots and applications that respect our developer rules, the technical limits and the law.
 
@@ -183,7 +183,7 @@ Celeste is not an emergency service. You can't reach the police, an ambulance or
 
 We don't generally screen messages before they are sent. We learn about problems from reports, from legal notices, from our own investigations and from automated systems.
 
-You can report a message, a person or a server from its menu in the app. Anyone, with or without an account, can also report illegal content by writing to `legal@celeste.gg`. Say where the content is, why you think it is illegal, your name and email address, and that you believe in good faith that what you say is accurate. Name and address aren't needed when the report is about sexual abuse of children. We confirm that we received your notice, then tell you what we decided and what you can do if you disagree. We assess every notice in a timely, diligent, objective and non-arbitrary way.
+You can report a message, a person or a server from its menu in the app. Anyone, with or without an account, can also report illegal content by writing to `legal@celeste.gg`. Say where the content is, why you think it is illegal, your name and email address, and that you believe in good faith that what you say is accurate. Name and address aren't needed when the report is about sexual abuse of children. We confirm that we received your notice. Whoever reports something, there or in the app, is told what we decided, in Celeste or by email, and what they can do if they disagree. We assess every notice in a timely, diligent, objective and non-arbitrary way.
 
 A report made in the app sends us what you reported and some of the messages around it, as the Privacy Policy describes.
 
@@ -195,7 +195,7 @@ To choose, we look at how serious the conduct is, the harm done or possible, con
 
 We may act at once and without notice when that is reasonably needed because of child exploitation, imminent physical danger, a security incident, a compromised account, destruction of evidence, large-scale spam or fraud, abuse of the infrastructure or a valid legal requirement.
 
-When we restrict your content or your account, we tell you what we did, the facts behind it, the rule or law it rests on, where and for how long it applies when that matters, whether an automated system was involved, and how to contest it. You find this in the app under User Settings, Account Standing. If your account is suspended, sign in with your password and the page shows it. The law makes an exception for deceptive bulk commercial content. We may also leave out information when giving it would be illegal, weaken a security measure, reveal something confidential, put someone in danger, interfere with an investigation or help further abuse.
+When we restrict your content or your account, we tell you what we did, the facts behind it, the rule or law it rests on, where and for how long it applies when that matters, whether an automated system was involved, and how to contest it. User Settings, Account Standing shows the restriction, its reason and how long it lasts. If your account is suspended, sign in with your password and the page shows it. If something from this list is missing there, write to `appeals@celeste.gg` and we tell you. The law makes an exception for deceptive bulk commercial content. We may also leave out information when giving it would be illegal, weaken a security measure, reveal something confidential, put someone in danger, interfere with an investigation or help further abuse.
 
 Don't knowingly send false, manipulated, misleading or abusive reports or appeals. An honest report that we end up rejecting breaks no rule.
 
@@ -203,7 +203,7 @@ Don't knowingly send false, manipulated, misleading or abusive reports or appeal
 
 These terms start when you first accept them or first use Celeste, and last until one of us ends them.
 
-You can stop at any time. To end the agreement, delete your account in User Settings and stop using the services. Disabling an account, or no longer using it, doesn't delete it. Before you delete it, export what you want to keep and hand over the servers, bots and applications that should go on: an account that owns a server can't be deleted. You have 14 days to change your mind by signing in again. Deletion can cost you access to messages, servers, purchases, supporter benefits, bots and applications. What we delete and what we keep is in the Privacy Policy.
+You can stop at any time. To end the agreement, delete your account in User Settings and stop using the services. Disabling an account, or no longer using it, doesn't delete it. Before you delete it, export what you want to keep and hand over the servers, bots and applications that should go on: an account that owns a server can't be deleted. You have 14 days to change your mind by signing in again. Deletion can cost you access to messages, servers, items from the shop, bots and applications. What we delete and what we keep is in the Privacy Policy.
 
 We may suspend or end some or all of your access when:
 
@@ -218,7 +218,7 @@ Where it is reasonable and legal, we warn you first or use a lighter measure. Se
 
 We don't close accounts for inactivity alone. If that ever changes, we give reasonable notice and a chance to access or export your data first, unless a legal or security reason prevents it.
 
-What is meant to last goes on after these terms end: intellectual property, licenses already used, feedback, liability, disputes, and any payment or legal obligation still open.
+What is meant to last goes on after these terms end: intellectual property, licenses already used, feedback, liability, disputes, and any obligation still open.
 
 ## Appeals
 
@@ -276,7 +276,7 @@ If you use Celeste mainly for a business, a profession, a public authority or an
 
 As far as the law allows, such a user answers for claims brought by third parties that directly result from its unlawful content, intentional misconduct, material violation of these terms or infringement of someone's rights. This doesn't apply to the extent that the claim comes from our own breach, negligence, unlawful conduct or unauthorized change to the user's content.
 
-Other developer, commercial or organizational terms may apply to APIs, applications, integrations, paid services or professional uses.
+Other developer, commercial or organizational terms may apply to APIs, applications, integrations or professional uses.
 
 ## Governing law and resolving disputes
 
@@ -290,11 +290,11 @@ You can contact a court, a regulator, a data protection authority, a consumer pr
 
 These terms may change as Celeste does.
 
-When a change matters, we publish the new version with its effective date, explain what changed, and tell the users concerned in the app or by another usual channel. We may ask you to accept the new version expressly.
+When a change matters, we publish the new version with its effective date, explain what changed, and make reasonable efforts to tell the users concerned in the app or by another usual channel. We may ask you to accept the new version expressly.
 
 A change can take effect immediately when that is reasonably needed because of a new legal requirement, an urgent safety or security risk or serious abuse, or when it benefits users without reducing their rights.
 
-If you don't agree with a new version, you can stop using Celeste and delete your account before it takes effect. Using Celeste after that date counts as acceptance where the law recognizes that form of acceptance.
+If you don't agree with a new version, you can stop using Celeste and delete your account, before it takes effect or at any time after. Using Celeste after that date counts as acceptance where the law recognizes that form of acceptance.
 
 The version on our official legal pages is the current one. The public Git history shows how the text changed. It doesn't replace a notice or an acceptance that the law requires.
 

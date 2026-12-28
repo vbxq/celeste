@@ -26,7 +26,7 @@ And there is moderation: accounts disabled without explanation, bans with no rea
 
 ### Is Celeste open source / self-hostable?
 
-No, and you can't self-host it today. Patreon supporters get read-only access to a large part of the code, but there is no public build to download or run.
+No, and you can't self-host it today. There is no public build to download or run.
 
 We put an enormous amount of time into this and we aren't ready to hand all of it over. The main instance also has to survive first, and a fully public backend would be easy to clone and fragment. Some pieces may open up over time, such as libraries and tools. The core service won't, for now.
 
@@ -57,11 +57,9 @@ We'll grow the team when there is a real reason to.
 
 ### How is Celeste funded?
 
-By the people who choose to support it, mainly through Patreon. The money goes to servers, file storage, bandwidth, and the time spent building and maintaining the service.
+It isn't, for now. Celeste is in alpha: nothing is sold, there are no ads and no subscription. What it costs is servers, file storage, bandwidth, and the time spent building and maintaining it.
 
-Support tiers can add extras: higher upload limits, read-only access to parts of the code, early features. The Patreon page has the full list. Chat, voice, communities and cosmetics are never behind a paywall.
-
-We don't want Celeste to become an ad platform, or user data to become the product. If Patreon stops being enough one day, we'll say so openly before changing anything.
+We don't want Celeste to become an ad platform, or user data to become the product. Chat, voice, communities and cosmetics are never behind a paywall. If we need money one day, we'll say so openly before changing anything.
 
 ---
 
