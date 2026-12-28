@@ -1,165 +1,155 @@
 # Celeste FAQ
 
-Short answers to the questions people actually ask. For anything legal or exhaustive, the [Terms of Service](https://celeste.gg/tos) are the source of truth.
+Short answers. The binding texts are the [Terms of Service](./terms_of_service.md), the [Privacy Policy](./privacy_policy.md) and the [Community Guidelines](./community_guidelines.md).
 
 ---
 
 ### What exactly is Celeste?
 
-Celeste is an independent, from-scratch reimplementation of Discord's backend. Because it speaks the same API, the apps, bots, and clients built for Discord work with Celeste without modification, but the service itself is entirely separate: our own servers, our own rules, our own way of paying for it.
+A chat service that runs on its own reimplementation of Discord's backend, written from scratch. It speaks the same API, so the clients, bots and libraries made for Discord work here once they are pointed at Celeste. Everything else is separate: our servers, our rules, our way of paying for it. It is not affiliated with Discord.
 
-If you're here to talk with friends or run a community, that's all you need to know. Have fun!
+If you came to talk with friends or run a community, that's all you need to know.
 
 ---
 
 ### Why are you building this?
 
-A few reasons, roughly in the order they matter to us.
+Mostly because it's a hard and interesting problem. Rebuilding a backend this large from the outside, closely enough that the client can't tell, is most of the appeal.
 
-Mostly because it's a hard, interesting problem. Rebuilding a backend this large from the outside, closely enough that unmodified clients can't tell the difference is genuinely difficult, and that's most of the appeal.
+Then there is the age verification Discord is rolling out. For a lot of people that's a dealbreaker, and for us too.
 
-Then there's the age verification Discord is rolling out. For a lot of people that's a dealbreaker; it is for us too.
+There is also where Discord went with Orbs, quests, Nitro, badges and avatar decorations. It turned into an RPG where everything is monetized. Here, those things are free. It costs us almost nothing to keep them that way.
 
-There's also where Discord has drifted. Orbs/quests, nitro, badges, avatar decorations, it turned into an RPG where everything is monetized. On Celeste those things are free. It costs us almost nothing to keep them that way, and it changes how the platform feels to use.
-
-And there's moderation: accounts disabled without explanation, bans with no real recourse, decisions that look arbitrary from the outside. Celeste stays simple and predictable, we step in when something is illegal or puts people in danger, and the rest is left to server owners and their teams.
+And there is moderation: accounts disabled without explanation, bans with no real recourse. On Celeste we step in when something is illegal, puts people in danger or attacks the service, we tell you why, and the rest is left to server owners and their teams.
 
 ---
 
 ### Is Celeste open source / self-hostable?
 
-Not fully, and not self-hostable today. Patreon supporters get read-only access to a large part of the codebase, but there's no public build to download or run.
+No, and you can't self-host it today. Patreon supporters get read-only access to a large part of the code, but there is no public build to download or run.
 
-Two reasons, and the first is the honest one: this is work we've put an enormous amount of time into, and we're not ready to hand all of it over. The second is practical, the main instance has to survive first, and a fully public backend would be trivial to clone and fragment. Some pieces may open up over time (libraries, tools, isolated components); the core service won't, for now.
+We put an enormous amount of time into this and we aren't ready to hand all of it over. The main instance also has to survive first, and a fully public backend would be easy to clone and fragment. Some pieces may open up over time, such as libraries and tools. The core service won't, for now.
 
-That's not opacity: we write openly about the architecture and the tradeoffs on the blog, and while Celeste is small you can just ask in #general of our main guild, if we can answer without exposing something sensitive, we usually will.
+If you want to know how something works, ask in #general on our main server. If we can answer without exposing something sensitive, we usually will.
 
 ---
 
 ### Are my messages private? Can you read them?
 
-Messages on Celeste aren't end-to-end encrypted, same as Discord, and most platforms like it. Content is readable at the service level, so if you need a cryptographic guarantee that nobody, us included, can ever read a message, use Signal. Celeste isn't built for that.
+They aren't end-to-end encrypted, same as Discord. Our servers can read them, and the people who run Celeste have the technical means to open a conversation, private ones included. Calls aren't end-to-end encrypted either, and they aren't recorded. If you need a guarantee that nobody can read a message, us included, use Signal.
 
-In practice, we don't read private conversations, we don't monitor or scan them. The exceptions are narrow: something you report to us (the report includes the message), and anything involving CSAM, which we're legally and morally bound to verify.
+We don't go reading private conversations. We look when something is reported to us (the report brings the message and some of those around it), when child abuse material is involved, when the security of the service needs it, or when the law requires it. Programs also compare messages and links to catch spam, in private conversations too.
 
-The rest, arguments, content you don't like, someone being annoying, we don't handle by reading your messages. Block them; that's the tool.
+If someone annoys you or posts things you don't like, block them.
 
 ---
 
 ### How many people are on the team?
 
-Two, for now, after that, we'll see.
+Two, for now.
 
-- **haydar** - engineering
-- **mizuki** - trust & safety
+- haydar, engineering
+- mizuki, trust & safety
 
-That's the whole team, and it's deliberate. It keeps us saying no to a lot, decisions fast, and the direction coherent, no hidden machinery, what you see is what it is.
-
-Small doesn't mean careless. We keep Celeste simple enough to run properly, and we grow the team only when there's a real reason to.
+We'll grow the team when there is a real reason to.
 
 ---
 
 ### How is Celeste funded?
 
-Celeste is funded by the people who choose to support it, mainly through Patreon. The model is deliberately simple: those who can and want to chip in help cover the infrastructure, and everyone uses the same core platform either way.
+By the people who choose to support it, mainly through Patreon. The money goes to servers, file storage, bandwidth, and the time spent building and maintaining the service.
 
-The costs are nothing exotic: servers, file storage, bandwidth, and the time spent building and maintaining the service.
+Support tiers can add extras: higher upload limits, read-only access to parts of the code, early features. The Patreon page has the full list. Chat, voice, communities and cosmetics are never behind a paywall.
 
-Support tiers can add technical perks: higher upload limits, read-only access to parts of the codebase, early features. But the main experience stays free: chat, voice, communities, and cosmetics are never behind a paywall. The full list of tiers and benefits is in the Patreon section.
-
-Long term, the goal is to keep the business model aligned with the people using it. We don't want Celeste to become an ad platform, and we don't want user data to become the product. If Patreon stops being enough one day, we'll say so openly rather than quietly changing the privacy policy and hoping nobody notices.
+We don't want Celeste to become an ad platform, or user data to become the product. If Patreon stops being enough one day, we'll say so openly before changing anything.
 
 ---
 
 ### What happens if the project shuts down one day?
 
-The goal is for Celeste to last, and we're serious about that, but it's a fair question, so here's the plan if it ever had to end.
-
-Users would be warned well in advance, publicly and through every channel we have, not overnight, not silently. We'd provide ways to recover your data: messages, servers, files, contacts, and anything else that can reasonably be exported. Nobody should lose their history just because the project stops.
-
-It's a scenario we take seriously without obsessing over it. The best way to avoid it is still to build something people genuinely want to keep using.
+We want Celeste to last. If it had to end, we would warn everyone well in advance, publicly and through every channel we have, and give you ways to get your data back: messages, servers, files, contacts and whatever else can reasonably be exported. An emergency or a legal order could make that impossible, and the [Terms](./terms_of_service.md#service-changes-availability-and-shutdown) say so.
 
 ---
 
 ### What is not allowed on Celeste, and what is left to servers?
 
-The general rule is simple: Celeste steps in when something is illegal, puts people in danger, or attacks the platform itself. Everything else belongs, as much as possible, to the governance of each server.
+We step in when something is illegal, puts people in danger or attacks the platform.
 
-Some things are never tolerated and can trigger immediate platform-level action: CSAM, doxxing, credible threats, incitement to physical violence, organized fraud, content covered by international sanctions, and anything that clearly falls under criminal law. There's no grey area here, we comply with our legal obligations where required.
+Some things are never tolerated and can get you removed at once: child abuse material, doxxing, credible threats, incitement to violence, organized fraud, content covered by international sanctions, and anything that clearly falls under criminal law. We follow our legal obligations where they apply.
 
-A second category is about keeping the service alive and usable for everyone: spam and mass automated abuse, ban evasion, attacks on the infrastructure, and similar behavior that isn't necessarily criminal but degrades the platform for everyone else.
+We also act on what makes the service worse for everyone without always being criminal, such as spam, mass automated abuse, ban evasion and attacks on the infrastructure.
 
-Everything else is handled at the server level: personal disputes, unpleasant opinions, offensive content, bad jokes, or communities with a culture you simply don't like. Celeste doesn't try to be the referee of every social interaction between consenting adults. If someone bothers you in a server, talk to its moderators or block the person; if an entire server isn't for you, leave it.
+Personal disputes, unpleasant opinions, offensive content, bad jokes and communities whose culture you don't like are handled by each server. Talk to its moderators, block the person, or leave.
 
 **What about NSFW?**
 
-NSFW communities are allowed, as long as they're clearly labeled and comply with French and European law. It isn't what Celeste is for, and it isn't a direction we want to push, so these communities aren't eligible for Verified Server status, Partner, or public Discovery placement. But within the legal rules, they can exist like any other.
+NSFW communities are allowed if they are clearly labeled, age-restricted and follow French and European law. They can't get Verified Server status, become Partners or appear in public Discovery.
 
-For the full details, including the nuances this summary doesn't cover, we strongly recommend reading our [Terms of Service](https://celeste.gg/tos). We made an effort to keep them readable.
+The full rules are in the [Community Guidelines](./community_guidelines.md).
 
 ---
 
 ### How do I report problematic content or behavior?
 
-Two channels, depending on what you're reporting.
+In the app: right-click (or long-press) the message, profile or server and choose Report. It sends the context with it, so use this whenever you can.
 
-For most cases, use the in-app reporting system: inappropriate messages, abusive behavior, anything that seems to break Celeste's rules. Right-click the message or profile and choose **Report**. This is the preferred channel: it carries the relevant context with the report and lets us track and handle each one properly.
+Write to `legal@celeste.gg` for legal requests, requests from authorities, child abuse material with context from outside Celeste, credible threats, doxxing, anything about someone's immediate safety, or if you have no account. We give these priority and usually read them within 24 hours. If someone is in danger right now, call the emergency services first.
 
-Some matters need the other channel: legal requests, CSAM reports with context from outside the platform, formal requests from authorities, credible threats, doxxing, or anything involving someone's immediate safety. For these, contact us directly at **legal@celeste.gg**. Reports sent there are reviewed with priority, usually within 24 hours.
-
-What is *not* a reporting channel: DMs to Celeste's staff, random messages on the official server, or mentions on social media. These aren't reliable, they can be missed, and they guarantee no proper follow-up.
+Messages to staff, posts on the official server and mentions on social media aren't reports. They can be missed.
 
 ---
 
 ### Where is my data stored?
 
-Celeste is hosted in Europe, across two providers: OVH in France and Hetzner in Germany. That's where your messages, servers, profiles, and everything tied to your account live. Both operate under the GDPR and keep their servers on European soil.
+Our databases and main servers are at OVH, in France. That's where your messages, servers and profile live.
 
-Files are stored and distributed through Backblaze and Cloudflare. A CDN works by caching content close to users, so cached copies of a file may briefly live on edge servers elsewhere in the world, but the authoritative copy stays in Europe.
+Files are stored at Backblaze, in Amsterdam, and delivered through Cloudflare, which keeps copies close to the people who open them, anywhere in the world.
 
-Voice is a separate case, because its constraints are nothing like the rest of the platform: low latency, high bandwidth, servers kept close to users. Voice may run on variable providers, chosen for the best balance of quality, latency, and cost in each region, but nothing about voice is stored. Audio is transmitted in real time, kept nowhere, and gone the moment the call ends.
+We also have two servers at IONOS in the United States. One runs our staff panel and the status page. The other carries calls, makes link previews and converts media. More servers for voice may be added in other regions, to stay close to users. Calls aren't recorded.
 
-Your persistent account data stays in Europe.
+The full list of companies is in the [Privacy Policy](./privacy_policy.md#with-service-providers).
 
 ---
 
 ### How do I exercise my GDPR rights?
 
-It depends on what you want to do.
+To delete your account: User Settings, Account, Delete Account. You have 14 days to change your mind by signing in again.
 
-To delete your account, you can do it straight from the app: **User Settings → My Account → Delete Account**.
+To get a copy of your data: User Settings, Data & Privacy, then request your data. You need a verified email. You get a message with a link when the copy is ready, usually the same day. The copy has your messages, servers and account in open formats, and links to your files.
 
-To download a copy of your data (messages, servers, files, metadata), use the export tool in the same place: **User Settings → Data & Privacy → Request My Data**. The export is generated in an open format and sent to you within a few days.
-
-One case needs the legal channel: a formal GDPR request, or anything more specific: deletion beyond the standard flow, rectification, objection to processing, complaints, or questions about data we're legally required to retain. For these, write to **legal@celeste.gg** from the email address linked to your account. They're handled within the timeframe the GDPR requires, usually within one month.
+For anything else (corrections, objections, a deletion the button doesn't cover, a complaint, a question about what we have to keep), write to `privacy@celeste.gg` from the email address of your account. We answer within a month, as the GDPR requires. Complex requests can take up to two more, and we tell you if yours does.
 
 ---
 
 ### Is there an inactivity policy? Will my account be automatically deleted?
 
-No. If you create an account and don't log in for two years, it'll still be there when you come back. Your account stays yours until you choose to delete it.
+No. If you don't log in for two years, your account will still be there. If that ever changes, we'll warn you first.
 
 ---
 
 ### If I get banned, can I appeal?
 
-Platform-level bans happen for clearly illegal content, serious abuse, or attacks on the service; things like CSAM and other criminal activity, or large-scale spam and ban evasion. They aren't bans for opinions, jokes, or arguments. If you've been banned at the platform level, there's a specific reason behind it.
+Yes. Sign in with your password: the page tells you why the account is closed and lets you ask for a second look. You can also write to `appeals@celeste.gg` with the details. A person reads it. It's free, and you have at least six months.
 
-If you think there's been a genuine mistake; mistaken identity, wrong context; you can appeal at **legal@celeste.gg** with the relevant details. Appeals are reviewed case by case. If the ban is confirmed, the decision is final.
+Platform bans are for clearly illegal content, serious abuse or attacks on the service. They aren't for opinions, jokes or arguments. If the ban is confirmed, we only look at it again if you bring something new. You can still go to court.
 
-Bans inside a specific server are a different thing entirely: those are decided by that server's owners and moderators, and they're the ones to talk to.
+Bans inside a server are decided by its owners and moderators. Talk to them.
 
 ---
 
 ### Is there a mobile client?
 
-Yes, on both iOS and Android. They're patched builds of the official Discord mobile apps, pointed at Celeste instead of Discord, the same principle as on web and desktop. So the experience is very close to Discord mobile: it's essentially the same app, aimed somewhere else.
+Yes, for Android and iPhone. Both are the official Discord app, patched to connect to Celeste.
 
-- **Android:** https://github.com/vbxq/celeste-patcher/releases/latest/download/CelesteManager.apk
-- **iOS:** temporarily unavailable while the build is reworked, it'll be back.
+- Android: https://github.com/vbxq/celeste-patcher/releases/latest/download/CelesteManager.apk
+- iPhone: install it with AltStore, SideStore or Sideloadly, from https://github.com/vbxq/celeste-ipa/releases/latest/download/source.json
+
+Notifications while the app is closed only work on Android for now. If you'd rather install nothing on an iPhone, open Celeste in Safari and add it to your home screen.
 
 ---
 
 ### Is there a desktop app?
 
-Yes, a patcher is in the works.
+Yes, for Windows, macOS and Linux, 64-bit: https://celeste.gg/download
+
+It updates itself. Windows and macOS warn you the first time you open it, because it isn't signed with a paid certificate.
