@@ -5,9 +5,11 @@
 
 ## The short version
 
-Say what you want and run your server your way, as long as nobody's safety, dignity, privacy or rights pay for it. We step in for what is illegal, dangerous or an attack on the service. The rest is up to server teams and to you. The full text is what counts.
+We step in for what is illegal, dangerous or an attack on the service. The rest is up to server teams and to you. The full text is what counts.
 
 ---
+
+Celeste exists so that people can talk, build communities, make things together and spend time with the people who matter to them. Express yourself, disagree, joke, debate, and give your community its own identity and rules. That can't come at the cost of someone else's safety, dignity, privacy or legal rights.
 
 These rules are part of our [Terms of Service](./terms_of_service.md). Everyone who uses Celeste has to follow them, bots and applications included. The Developer Terms of Service and Developer Policy may add requirements for those.
 
