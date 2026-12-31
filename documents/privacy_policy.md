@@ -1,7 +1,7 @@
 # Celeste Privacy Policy
 
 **Effective: December 28, 2026**  
-**Last updated: December 28, 2026**
+**Last updated: December 31, 2026**
 
 ## The short version
 
@@ -101,7 +101,7 @@ Nothing is sold on Celeste, so we hold no payment information. If that ever chan
 
 If you make a bot or an application, we process your account details, its name, description, icon, public keys, redirect addresses, permissions, token, installations, owner, verification and what you write to us about it.
 
-We also process technical data about the use of the API and the gateway: endpoints, events, response codes, rate limits, application and account identifiers, times and security signals. The Developer Terms of Service and Developer Policy will add to this once they are published.
+We also process technical data about the use of the API and the gateway: endpoints, events, response codes, rate limits, application and account identifiers, times and security signals. The [Developer Terms of Service](./developer_terms_of_service.md) and [Developer Policy](./developer_policy.md) add to this.
 
 Never put a secret or a bot token in a public repository, a screenshot, a log or a support request.
 
@@ -109,7 +109,7 @@ Never put a secret or a bot token in a public repository, a screenshot, a log or
 
 When you connect, we process your IP address, the time, the approximate place and the network the address points to, your browser or application and its version, your system, language, time zone, what your device can do and protocol details. The place comes from a database on our own servers, so your address isn't sent to anyone to find it.
 
-We remember up to 100 IP addresses per account, with the country and town they point to and when they were first and last used. We use them to notice a sign-in that isn't yours, and to stop abuse.
+We remember up to 100 IP addresses per account, for a year at most, with the country and town they point to and when they were first and last used. We use them to notice a sign-in that isn't yours, and to stop abuse.
 
 If you use the Android application, we keep the identifier Google gives your phone so that we can send it notifications.
 
@@ -276,7 +276,7 @@ We keep personal data only as long as reasonably necessary for the purposes on t
 | Backups | 90 days at most |
 | Copies at Cloudflare | Minutes for files in messages. Up to 30 days for public pictures such as avatars and emojis |
 | Links to files in messages | Each link works for 24 hours, for anyone who has it. The app renews them for people who can see the message |
-| IP addresses linked to your account | The last 100, until the account is erased |
+| IP addresses linked to your account | The last 100, for a year at most |
 | Banned IP addresses | 12 months at most |
 | Signals used against spam and abuse | Until the account is erased |
 | Technical, security and performance logs, including those of calls | 14 days in our log system, up to 30 days on the machines. Aggregated or anonymized measurements can be kept longer |
@@ -313,7 +313,7 @@ We keep your account until you delete it. We may check from time to time whether
 
 We use technical and organizational measures against unauthorized access, loss, alteration, disclosure and destruction. Depending on the data and the systems, they include access controls, protection of credentials, restricted administrative permissions, hashed passwords, encrypted backups, rate limits, abuse detection, and security testing and reviews. We review these measures regularly and update them as the service, the known risks, the technology and the law change.
 
-Messages are stored in a form our servers can read. The people who run Celeste have the technical means to open any conversation, private ones included. They may do so only for a specific operational, security, safety, support or legal reason, such as a report, an attack or a legal order. Opening a private conversation out of curiosity or for personal reasons is forbidden. The sanctions staff take and the changes they make are recorded in a journal.
+Messages are stored in a form our servers can read. The people who run Celeste have the technical means to open any conversation, private ones included. They may do so only for a specific operational, security, safety, support or legal reason, such as a report, an attack or a legal order. Opening a private conversation out of curiosity or for personal reasons is forbidden. The sanctions staff take and the changes they make are recorded in a journal. Each time they open a private conversation, that is recorded too.
 
 No online service removes every risk. You can help by using a strong password you use nowhere else, turning on two-factor authentication, protecting your email account, avoiding untrusted clients, plugins and modifications, and never sharing your password, token, session credentials or recovery codes.
 
@@ -395,7 +395,7 @@ We try to send a provider only what its task needs. EU law allows these transfer
 
 Server owners can install bots and applications made by others. When you use one, its developer may process your information independently from us, and our policy doesn't replace theirs.
 
-Developers must respect data protection law, the permissions users and server owners gave them, and our Developer Terms of Service and Developer Policy once published. They should collect only what they need for a purpose they disclosed, protect it, explain it in a privacy notice, and delete it when they no longer need it. We may restrict an application that creates a material privacy, safety, security or legal risk.
+Developers must respect data protection law, the permissions users and server owners gave them, and our [Developer Terms of Service](./developer_terms_of_service.md) and [Developer Policy](./developer_policy.md). They should collect only what they need for a purpose they disclosed, protect it, explain it in a privacy notice, and delete it when they no longer need it. We may restrict an application that creates a material privacy, safety, security or legal risk.
 
 Websites you open from a link or an embed follow their own policies.
 

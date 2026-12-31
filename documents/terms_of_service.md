@@ -1,7 +1,7 @@
 # Celeste Terms of Service
 
 **Effective: December 28, 2026**  
-**Last updated: December 28, 2026**
+**Last updated: December 31, 2026**
 
 ## The short version
 
@@ -15,7 +15,7 @@ These terms are the agreement between you and Celeste. You accept them by creati
 
 "Services" means our websites, applications, APIs, gateways, voice servers, official clients and patchers, and the features that come with them.
 
-The [Privacy Policy](./privacy_policy.md), the [Community Guidelines](./community_guidelines.md) and the [Vulnerability Disclosure Policy](./vulnerability_disclosure_policy.md) are part of these terms, along with any terms we show you for a specific feature. If you use our API or run a bot, the Developer Terms of Service and Developer Policy will apply too once they are published. Nothing is sold on Celeste. If that ever changes, the terms shown before a transaction will also apply.
+The [Privacy Policy](./privacy_policy.md), the [Community Guidelines](./community_guidelines.md) and the [Vulnerability Disclosure Policy](./vulnerability_disclosure_policy.md) are part of these terms, along with any terms we show you for a specific feature. If you use our API or run a bot, the [Developer Terms of Service](./developer_terms_of_service.md) and [Developer Policy](./developer_policy.md) apply too. Nothing is sold on Celeste. If that ever changes, the terms shown before a transaction will also apply.
 
 ## Who we are
 
@@ -150,7 +150,7 @@ We can't prevent every harmful act before it happens. We do assess valid reports
 
 You can reach websites, bots, applications, integrations and other services through Celeste that we don't run. Using them is your choice. They have their own terms and privacy policies, and their developers are responsible for them. We don't control or guarantee their availability, security, content or handling of data. Being compatible with Celeste, or listed on it, is no endorsement.
 
-Developers who use our API, tools or platform data must follow the Developer Terms of Service and Developer Policy once they are published.
+Developers who use our API, tools or platform data must follow the [Developer Terms of Service](./developer_terms_of_service.md) and [Developer Policy](./developer_policy.md).
 
 We may restrict or remove a third-party service that breaks our rules, creates a material security or privacy risk, harms users, abuses the platform, or exposes Celeste to legal or operational risk.
 
