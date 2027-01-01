@@ -39,7 +39,7 @@ And it doesn't have to be one or the other. You can use both.
 
 Not today. We're two people, and we'd rather get it right before opening it up. Some libraries and tools may come first.
 
-Want to know how something works? Ask us in #public-chat. Careful, we like talking about it.
+Want to know how something works? Ask us in #public-chat, or take a look at our [engineering blog](https://celeste.gg/blog), where we explain how Celeste is built.
 
 ---
 
@@ -112,7 +112,7 @@ Our databases and main servers are at OVH, in France. That's where your messages
 
 Files are stored at Backblaze, in Amsterdam, and delivered through Cloudflare, which keeps copies close to the people who open them, anywhere in the world.
 
-We also have two servers at IONOS in the United States. One runs our staff panel and the status page. The other carries calls, makes link previews and converts media. More servers for voice may be added in other regions, to stay close to users. Calls aren't recorded.
+Some data also passes through servers in the United States, for calls, link previews and media conversion. More servers for voice may be added in other regions, to stay close to users. Calls aren't recorded.
 
 The full list of companies is in the [Privacy Policy](./privacy_policy.md#with-service-providers).
 

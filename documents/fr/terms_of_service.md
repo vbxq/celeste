@@ -25,7 +25,7 @@ Celeste est un service de discussion indépendant, à l'adresse `celeste.gg`. Il
 Une personne privée édite Celeste, à titre non professionnel. La loi française (article 1-1, II de la loi n° 2004-575 du 21 juin 2004) permet à un tel éditeur de rester anonyme pour le public, à condition que l'hébergeur connaisse son identité et soit nommé. Les hébergeurs sont :
 
 * OVH SAS, 2 rue Kellermann, 59100 Roubaix, France, pour les bases de données et les serveurs principaux ;
-* IONOS Inc., 100 North 18th Street, Suite 400, Philadelphia, PA 19103, États-Unis, pour deux autres machines ;
+* IONOS Inc., 100 North 18th Street, Suite 400, Philadelphia, PA 19103, États-Unis, pour d'autres serveurs ;
 * Backblaze, Inc., à Amsterdam, pour les fichiers envoyés.
 
 Écrivez à `contact@celeste.gg` si vous utilisez Celeste, et à `legal@celeste.gg` si vous êtes une autorité. Nous lisons le français et l'anglais.

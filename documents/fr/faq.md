@@ -41,7 +41,7 @@ Et rien n'oblige à choisir. Vous pouvez utiliser les deux.
 
 Pas aujourd'hui. Nous sommes deux, et nous préférons bien faire les choses avant de l'ouvrir. Des bibliothèques et des outils viendront peut-être d'abord.
 
-Vous voulez savoir comment quelque chose fonctionne ? Demandez-nous dans #public-chat. Attention, on adore en parler.
+Vous voulez savoir comment quelque chose fonctionne ? Demandez-nous dans #public-chat, ou jetez un œil à notre [blog d'ingénierie](https://celeste.gg/fr/blog), où nous expliquons comment Celeste est construit.
 
 ---
 
@@ -114,7 +114,7 @@ Nos bases de données et nos serveurs principaux sont chez OVH, en France. C'est
 
 Les fichiers sont stockés chez Backblaze, à Amsterdam, et distribués par Cloudflare, qui en garde des copies près des personnes qui les ouvrent, partout dans le monde.
 
-Nous avons aussi deux serveurs chez IONOS aux États-Unis. L'un fait fonctionner le panneau de notre équipe et la page d'état. L'autre transporte des appels, fait les aperçus de liens et convertit les médias. D'autres serveurs vocaux pourront être ajoutés dans d'autres régions, pour rester près des utilisateurs. Les appels ne sont pas enregistrés.
+Certaines données passent aussi par des serveurs aux États-Unis, pour les appels, les aperçus de liens et la conversion des médias. D'autres serveurs vocaux pourront être ajoutés dans d'autres régions, pour rester près des utilisateurs. Les appels ne sont pas enregistrés.
 
 La liste complète des entreprises se trouve dans la [Politique de confidentialité](./privacy_policy.md#aux-prestataires-de-services).
 

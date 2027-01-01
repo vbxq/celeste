@@ -230,7 +230,7 @@ These companies work for us or receive data because of a feature. Those that wor
 | Who | What for | What they may process | Where |
 | --- | --- | --- | --- |
 | OVHcloud | Our main servers: databases, messages, API, calls that go through France, checking pictures for sexual content, logs, our email | Everything described on this page, except uploaded files | France |
-| IONOS | Two servers: the staff panel and the status page on one; calls that go through the United States, link previews, converting media, checking pictures for sexual content and spare email on the other | What passes through those tasks, including private messages and reports when staff open them | United States |
+| IONOS | Servers for calls that go through the United States, link previews, converting media, checking pictures for sexual content, spare email, and our team's work | What passes through those tasks, including private messages and reports that our team has to review | United States |
 | Cloudflare | Domain names, traffic, protection against attacks, cached files | IP addresses, requests and what they carry, cached files | Worldwide |
 | Backblaze B2 | Storing uploaded files, and backups we encrypt before sending | Files, their identifiers and metadata; backups it can't read | Amsterdam |
 | Google (Firebase) | Notifications on Android | Your phone's notification identifier, and the text shown in the notification: who wrote, where, the message | Worldwide |
@@ -386,7 +386,7 @@ Our databases and main servers are in France, at OVHcloud. Uploaded files are st
 
 Calls go through a voice server in the region chosen in the settings, or the closest one by default. Today those servers are in France and the United States. We update this page before adding a new country.
 
-Two of our servers are in the United States, at IONOS. One runs the staff panel, so what staff open there, a reported message for example, passes through it. The other is the voice server for the United States. It also reads the links people post to make previews, converts pictures and videos, and checks some of them for sexual content.
+Some of our servers are in the United States, at IONOS. They carry the calls that go through that country, read the links people post to make previews, convert pictures and videos, and check some of them for sexual content. What our team has to review, a reported message for example, also passes through the United States.
 
 Cloudflare works worldwide: a request or a cached copy of a file can be handled near the person who asked for it. Google, hCaptcha, Klipy, Backblaze and the services you link may also process limited data outside the European Economic Area.
 

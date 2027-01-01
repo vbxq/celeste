@@ -24,7 +24,7 @@ Celeste is an independent chat service at `celeste.gg`. It is not affiliated wit
 A private person publishes Celeste, not as a business. French law (article 1-1, II of law no. 2004-575 of June 21, 2004) lets such a publisher stay anonymous to the public, as long as the host knows who they are and is named. The hosts are:
 
 * OVH SAS, 2 rue Kellermann, 59100 Roubaix, France, for the databases and main servers;
-* IONOS Inc., 100 North 18th Street, Suite 400, Philadelphia, PA 19103, United States, for two other machines;
+* IONOS Inc., 100 North 18th Street, Suite 400, Philadelphia, PA 19103, United States, for other servers;
 * Backblaze, Inc., in Amsterdam, for uploaded files.
 
 Write to `contact@celeste.gg` if you use Celeste, and to `legal@celeste.gg` if you are an authority. We read French and English.

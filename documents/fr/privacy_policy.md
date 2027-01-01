@@ -231,7 +231,7 @@ Ces entreprises travaillent pour nous ou reçoivent des données en raison d'une
 | Qui | Pour quoi | Ce qu'ils peuvent traiter | Où |
 | --- | --- | --- | --- |
 | OVHcloud | Nos serveurs principaux : bases de données, messages, API, appels qui passent par la France, recherche de contenus sexuels dans les images, journaux, nos e-mails | Tout ce qui est décrit sur cette page, sauf les fichiers envoyés | France |
-| IONOS | Deux serveurs : le panneau de l'équipe et la page d'état sur l'un ; les appels qui passent par les États-Unis, les aperçus de liens, la conversion des médias, la recherche de contenus sexuels dans les images et les e-mails de secours sur l'autre | Ce qui passe par ces tâches, y compris les messages privés et les signalements lorsque l'équipe les ouvre | États-Unis |
+| IONOS | Serveurs pour les appels qui passent par les États-Unis, les aperçus de liens, la conversion des médias, la recherche de contenus sexuels dans les images, les e-mails de secours et le travail de notre équipe | Ce qui passe par ces tâches, y compris les messages privés et les signalements que notre équipe doit examiner | États-Unis |
 | Cloudflare | Noms de domaine, trafic, protection contre les attaques, fichiers en cache | Adresses IP, requêtes et ce qu'elles transportent, fichiers en cache | Monde entier |
 | Backblaze B2 | Stockage des fichiers envoyés, et des sauvegardes que nous chiffrons avant l'envoi | Les fichiers, leurs identifiants et métadonnées ; des sauvegardes qu'il ne peut pas lire | Amsterdam |
 | Google (Firebase) | Notifications sur Android | L'identifiant de notification de votre téléphone, et le texte affiché dans la notification : qui a écrit, où, le message | Monde entier |
@@ -387,7 +387,7 @@ Nos bases de données et nos serveurs principaux sont en France, chez OVHcloud. 
 
 Les appels passent par un serveur vocal de la région choisie dans les paramètres, ou par le plus proche par défaut. Aujourd'hui, ces serveurs sont en France et aux États-Unis. Nous mettons cette page à jour avant d'ajouter un nouveau pays.
 
-Deux de nos serveurs sont aux États-Unis, chez IONOS. L'un fait fonctionner le panneau de l'équipe : ce que l'équipe y ouvre, un message signalé par exemple, passe donc par lui. L'autre est le serveur vocal des États-Unis. Il lit aussi les liens que les gens publient pour en faire des aperçus, convertit des images et des vidéos, et y cherche parfois les contenus sexuels.
+Certains de nos serveurs sont aux États-Unis, chez IONOS. Ils transportent les appels qui passent par ce pays, lisent les liens que les gens publient pour en faire des aperçus, convertissent des images et des vidéos, et y cherchent parfois les contenus sexuels. Ce que notre équipe doit examiner, un message signalé par exemple, passe aussi par les États-Unis.
 
 Cloudflare travaille dans le monde entier : une requête ou une copie en cache d'un fichier peut être traitée près de la personne qui l'a demandée. Google, hCaptcha, Klipy, Backblaze et les services que vous liez peuvent aussi traiter des données limitées hors de l'Espace économique européen.
 
