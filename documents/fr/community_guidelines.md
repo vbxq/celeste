@@ -96,7 +96,7 @@ Un contenu qui glorifie une souffrance réelle ou encourage d'autres à la repro
 
 ## Protégez les enfants et les adolescents
 
-Un mineur est ici toute personne de moins de 18 ans, quel que soit l'âge minimum d'inscription dans son pays. Cet âge minimum figure dans les [Conditions d'utilisation](./terms_of_service.md#âge-requis-et-responsabilité-des-parents-et-des-représentants-légaux).
+Un mineur est ici toute personne de moins de 18 ans, quel que soit l'âge minimum d'inscription dans son pays. Cet âge minimum figure dans les [Conditions d'utilisation](./terms_of_service.md#lâge-quil-faut-avoir).
 
 ### 10. Ne créez, ne détenez, ne demandez et ne distribuez jamais de contenus d'abus sexuels sur des enfants
 
@@ -244,7 +244,7 @@ N'utilisez pas sciemment Celeste pour porter atteinte à des droits d'auteur, de
 
 La discussion, la recherche, l'interopérabilité, la critique, la citation, la parodie et les autres usages que la loi protège restent autorisés.
 
-Pour vous plaindre d'une atteinte, suivez les [Conditions d'utilisation](./terms_of_service.md#réclamations-relatives-au-droit-dauteur-et-à-la-propriété-intellectuelle), ou notre politique sur le droit d'auteur et la propriété intellectuelle si nous en publions une.
+Pour vous plaindre d'une atteinte, suivez les [Conditions d'utilisation](./terms_of_service.md#si-quelquun-copie-votre-travail), ou notre politique sur le droit d'auteur et la propriété intellectuelle si nous en publions une.
 
 ### 28. Ne vendez pas et ne facilitez pas la vente de biens illégaux ou dangereux
 
@@ -317,7 +317,7 @@ Nous considérons la gravité, le contexte, le préjudice réel et possible, l'i
 
 Nous pouvons agir contre des comptes, serveurs, bots ou applications qui essaient de contourner une sanction ou de continuer par un autre compte ou une autre communauté.
 
-Nous vous disons ce que nous avons décidé, pourquoi, et comment le contester. Les [appels](./terms_of_service.md#appels) sont décrits dans les Conditions d'utilisation.
+Nous vous disons ce que nous avons décidé, pourquoi, et comment le contester. Les [appels](./terms_of_service.md#contester-une-décision) sont décrits dans les Conditions d'utilisation.
 
 ## Ce que ces règles n'interdisent pas
 

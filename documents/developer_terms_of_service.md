@@ -1,7 +1,7 @@
 # Developer Terms of Service
 
 **Effective: December 31, 2026**  
-**Last updated: December 31, 2026**
+**Last updated: January 1, 2027**
 
 ## What this covers
 
@@ -79,7 +79,7 @@ When we make a significant change, we'll make reasonable efforts to tell develop
 
 ## Governing law
 
-These Terms are governed by French law. Disputes are resolved by the competent French courts.
+These Terms are governed by French law. They impose no particular court, and you keep the mandatory protections of the country where you live.
 
 ## Contact
 

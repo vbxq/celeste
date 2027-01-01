@@ -1,7 +1,7 @@
 # Conditions d'utilisation pour les développeurs
 
 **En vigueur : 31 décembre 2026**  
-**Dernière mise à jour : 31 décembre 2026**  
+**Dernière mise à jour : 1er janvier 2027**  
 Cette page traduit la [version anglaise](../developer_terms_of_service.md), qui l'emporte en cas de différence, dans la mesure où la loi le permet.
 
 ## Ce que couvre ce document
@@ -80,7 +80,7 @@ Lorsque nous faisons un changement important, nous faisons des efforts raisonnab
 
 ## Droit applicable
 
-Ces Conditions sont régies par le droit français. Les litiges sont tranchés par les tribunaux français compétents.
+Ces Conditions sont régies par le droit français. Elles n'imposent aucun tribunal particulier, et vous gardez les protections impératives du pays où vous vivez.
 
 ## Contact
 

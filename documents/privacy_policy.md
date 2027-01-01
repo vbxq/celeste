@@ -1,7 +1,7 @@
 # Celeste Privacy Policy
 
-**Effective: December 28, 2026**  
-**Last updated: December 31, 2026**
+**Effective: January 1, 2027**  
+**Last updated: January 1, 2027**
 
 ## The short version
 
@@ -11,7 +11,7 @@ We keep what a chat service needs to work, and we don't sell it, show ads or tra
 
 This page says what personal data Celeste processes, why, who receives it, how long we keep it, and what you can do about it. It covers the services described in the [Terms of Service](./terms_of_service.md).
 
-"Celeste", "we" and "us" mean the team that runs Celeste. We decide why and how the data described here is processed, which makes us its controller. The Terms say who publishes Celeste, under [Who we are](./terms_of_service.md#who-we-are). "Personal data" or "personal information" is any information about a person who is identified or can be.
+"Celeste", "we" and "us" mean the team that runs Celeste. We decide why and how the data described here is processed, which makes us its controller. The Terms say who publishes Celeste, under [The people behind Celeste](./terms_of_service.md#the-people-behind-celeste). "Personal data" or "personal information" is any information about a person who is identified or can be.
 
 For anything about your data, write to `privacy@celeste.gg`.
 
@@ -23,13 +23,13 @@ We don't sell or rent personal data. We don't share it for behavioral advertisin
 
 We collect what is reasonably necessary to run, secure, maintain and improve Celeste. If an optional feature needs more, we explain it when you turn it on.
 
-Programs process your data to make features work: search, converting pictures and video, catching spam. That is a different thing from training a general-purpose AI model on it.
+Programs process your data to make features work: search, converting pictures and video, recognizing sexual content, catching spam. That is a different thing from training a general-purpose AI model on it.
 
 ## Where this Policy applies
 
 It applies to what we process through our services, and to what you send us when you write by email, report something, appeal, answer a survey, report a vulnerability or ask for help.
 
-It doesn't cover services run by others: bots, applications, websites, integrations, payment providers, client modifications. They have their own policies, so read them and check the permissions they ask for before you use them. Server owners and moderators may also handle information for their own community. We don't control what they export, record or do outside the tools we give them.
+It doesn't cover services run by others: bots, applications, websites, integrations, client modifications. They have their own policies, so read them and check the permissions they ask for before you use them. Server owners and moderators may also handle information for their own community. We don't control what they export, record or do outside the tools we give them.
 
 ## The information we collect
 
@@ -65,7 +65,9 @@ Who can see it depends on where you put it. A direct message is for the people i
 
 ### Voice, video, and streaming information
 
-Calls and streams pass through our servers in real time. We don't record or store them. The connection between you and our servers is encrypted, but calls are not end-to-end encrypted: our servers could technically access the sound and picture they pass on.
+Calls go through a voice server in the region chosen in the settings, or the closest one by default. Today those servers are in France and the United States. We update this page before adding a new country.
+
+Calls and streams pass through those servers in real time. We don't record or store them. The connection between you and our servers is encrypted, but calls are not end-to-end encrypted: our servers could technically access the sound and picture they pass on.
 
 To set up a call and keep it running we process who is in it, the channel, connection time and duration, region, network quality, latency, packet loss, what your device can do, and what we need to fix a problem. A stream has a preview picture, which exists only while it is live.
 
@@ -75,7 +77,11 @@ Something you choose to save, such as a voice message, is content like any other
 
 Uploaded media is processed so it can be stored, displayed, streamed, found and played on different devices: compression, resizing, conversion, thumbnails, previews, waveforms, reading its technical data, caching. We use the result only to run the feature, protect the service, or follow the law and our policies. Your file stays yours.
 
-We don't scan files for viruses today. Look at what you download before you open it.
+Programs also look for sexual content in the pictures and videos sent in messages, and in the pictures of links. They check all of them, private messages included, because each person can choose to blur or block such content, a server can have it removed, and our apps keep it covered for people under 18. Of a video, they look at three images.
+
+This check runs on our own servers, in France and the United States, with models that are part of our software. No picture is sent to another company for it, and none is used to train a model. The result is stored with the message, for as long as the message, and alerts nobody. If you tell us that a picture was wrongly marked, we keep that for 90 days. Avatars, banners, server icons, emojis and stickers aren't checked. The programs can be wrong, in both directions.
+
+We don't scan files for viruses. Be careful with what you download and open.
 
 ### Reports, appeals, and moderation information
 
@@ -92,10 +98,6 @@ When you write to us, on any of our addresses, we process your email address, yo
 If you report a vulnerability, we process your contact details, your report, the proof of concept, logs, screenshots and what else we need to investigate. The [Vulnerability Disclosure Policy](./vulnerability_disclosure_policy.md) says how we handle it.
 
 Bug reports on GitHub are public. Before posting one, remove personal data, tokens, cookies, private messages, credentials, private invitations and other secrets.
-
-### Payment and supporter information
-
-Nothing is sold on Celeste, so we hold no payment information. If that ever changes, this page will first say who handles the payments, what they collect and what we receive. We would not ordinarily receive or store your full card details.
 
 ### Developer and application information
 
@@ -123,7 +125,7 @@ We measure how the service performs: request duration, latency, queues, errors, 
 
 To protect Celeste and its users we process IP addresses, sign-ins and failed attempts, session changes, rate limits, signs about devices and clients, suspicious links between accounts, spam signals, reports, past sanctions, and patterns that suggest fraud, ban evasion, scraping, raids, attacks or stolen accounts.
 
-Programs also compare messages and links, private ones included, to catch the same thing being sent to many people. Where it is legal and reasonably necessary, they may analyze limited content, files, links, metadata or behavior to find spam, malware, risks to children, serious prohibited activity or attacks. We never use this for commercial profiling.
+Programs also compare messages and links, private ones included, to catch the same thing being sent to many people. Where it is legal and reasonably necessary, they may analyze limited content, pictures, links, metadata or behavior to find spam, risks to children, serious prohibited activity or attacks. We never use this for commercial profiling.
 
 ### Information received from other users
 
@@ -151,21 +153,21 @@ Reason: the contract. You don't have to give us this information, but without wh
 
 ### Maintaining account and service security
 
-We use technical, behavioral, account, content and security information to check who signs in, detect compromised accounts, enforce rate limits, find malware, investigate attacks, prevent fraud and protect our infrastructure.
+We use technical, behavioral, account, content and security information to check who signs in, detect compromised accounts, enforce rate limits, investigate attacks, prevent fraud and protect our infrastructure.
 
 Reason: the contract, and our legitimate interest in a safe and reliable service. We weigh it against the kind of data, what you can reasonably expect, the possible effect on you and the protection of minors.
 
 ### Enforcing our rules and protecting users
 
-We use reports, content, metadata, links between accounts and technical information to enforce the Terms and the Community Guidelines: reviewing reported messages and their context, finding spam, investigating child-safety concerns and coordinated abuse, restricting dangerous files, keeping evidence, sanctions and appeals.
+We use reports, content, metadata, links between accounts and technical information to enforce the Terms and the Community Guidelines: reviewing reported messages and their context, finding spam, investigating child-safety concerns and coordinated abuse, keeping evidence, sanctions and appeals.
 
 Reason: depending on the case, the contract, our legitimate interest in protecting users and the service, a legal obligation, or the vital interests of someone in serious and immediate danger.
 
 ### Operating automated moderation and safety systems
 
-Rules, fingerprints, reputation scores, statistics and other automated tools look for spam, malware, compromised accounts, illegal content, attacks and serious violations. We may use classifiers or machine learning for this too, and never your private content to train a general-purpose AI model.
+Rules, fingerprints, reputation scores, statistics and other automated tools look for spam, compromised accounts, illegal content, attacks and serious violations. We may use classifiers or machine learning for this too, and never your private content to train a general-purpose AI model.
 
-These tools can flag something, sort it, put it in a queue for review, block a file, slow you down, end a session or hold an action. When an account sends the same thing to many people, or joins others doing so, they can also block it for a time and remove those messages before any person has looked. You see it in Account Standing, and you can ask for a person to review it.
+These tools can flag something, sort it, put it in a queue for review, refuse a picture that was already taken down, slow you down, end a session or hold an action. When an account sends the same thing to many people, or joins others doing so, they can also block it for a time and remove those messages before any person has looked. You see it in Account Standing, and you can ask for a person to review it.
 
 Apart from an urgent security threat, a decision with legal or similarly serious effects on you should not rest on a program alone without a real chance of human review. A person reviews every eligible appeal.
 
@@ -174,10 +176,6 @@ Apart from an urgent security threat, a decision with legal or similarly serious
 We use account details, messages, technical logs and other relevant information to answer you, recover accounts, investigate bugs and handle complaints.
 
 Reason: the contract, or our legitimate interest in helping users and maintaining the service.
-
-### Processing payments and supporter benefits
-
-There are none today. If there ever are, we will describe here what we use and the legal reason for it before the first payment.
 
 ### Improving reliability and performance
 
@@ -231,8 +229,8 @@ These companies work for us or receive data because of a feature. Those that wor
 
 | Who | What for | What they may process | Where |
 | --- | --- | --- | --- |
-| OVHcloud | Our main servers: databases, messages, API, calls, logs, our email | Everything described on this page, except uploaded files | France |
-| IONOS | Two servers: the staff panel and the status page on one; calls, link previews, converting media and spare email on the other | What passes through those tasks, including private messages and reports when staff open them | United States |
+| OVHcloud | Our main servers: databases, messages, API, calls that go through France, checking pictures for sexual content, logs, our email | Everything described on this page, except uploaded files | France |
+| IONOS | Two servers: the staff panel and the status page on one; calls that go through the United States, link previews, converting media, checking pictures for sexual content and spare email on the other | What passes through those tasks, including private messages and reports when staff open them | United States |
 | Cloudflare | Domain names, traffic, protection against attacks, cached files | IP addresses, requests and what they carry, cached files | Worldwide |
 | Backblaze B2 | Storing uploaded files, and backups we encrypt before sending | Files, their identifiers and metadata; backups it can't read | Amsterdam |
 | Google (Firebase) | Notifications on Android | Your phone's notification identifier, and the text shown in the notification: who wrote, where, the message | Worldwide |
@@ -282,6 +280,7 @@ We keep personal data only as long as reasonably necessary for the purposes on t
 | Technical, security and performance logs, including those of calls | 14 days in our log system, up to 30 days on the machines. Aggregated or anonymized measurements can be kept longer |
 | Calls, video and streams | Not stored |
 | Voice messages | Like any other content, until deleted |
+| Result of the check for sexual content | As long as the message |
 | Search index and generated previews | As long as the content they come from |
 | Temporary copies made while converting media | Deleted after processing |
 | A server's audit log | 90 days |
@@ -301,7 +300,7 @@ We may delete earlier what is no longer needed. We may keep something longer whe
 
 Go to User Settings, Account, Delete Account. If you own servers, first give them to someone or delete them.
 
-For 14 days you can come back by signing in. After that we erase or anonymize what identifies you: name, email, password, sessions, devices, addresses, settings, friends, notes, items from the shop. Your messages stay in their conversations under "Deleted User", next to a number, because they are part of other people's history too. Delete the ones you don't want to leave before you go, or write to us. We can't delete what someone else downloaded, quoted, forwarded or saved.
+For 14 days you can come back by signing in. After that we erase or anonymize what identifies you: name, email, password, sessions, devices, addresses, settings, friends, notes, profile decorations. Your messages stay in their conversations under "Deleted User", next to a number, because they are part of other people's history too. Delete the ones you don't want to leave before you go, or write to us. We can't delete what someone else downloaded, quoted, forwarded or saved.
 
 Backups forget you within 90 days.
 
@@ -385,7 +384,9 @@ French law also lets you leave instructions about what happens to your data afte
 
 Our databases and main servers are in France, at OVHcloud. Uploaded files are stored in Amsterdam. We don't claim that every copy or request stays in the European Union.
 
-Two of our servers are in the United States, at IONOS. One runs the staff panel, so what staff open there, a reported message for example, passes through it. The other carries calls, reads the links people post to make previews, and converts pictures and videos.
+Calls go through a voice server in the region chosen in the settings, or the closest one by default. Today those servers are in France and the United States. We update this page before adding a new country.
+
+Two of our servers are in the United States, at IONOS. One runs the staff panel, so what staff open there, a reported message for example, passes through it. The other is the voice server for the United States. It also reads the links people post to make previews, converts pictures and videos, and checks some of them for sexual content.
 
 Cloudflare works worldwide: a request or a cached copy of a file can be handled near the person who asked for it. Google, hCaptcha, Klipy, Backblaze and the services you link may also process limited data outside the European Economic Area.
 
@@ -407,7 +408,7 @@ We may process limited data about people who have no account: someone mentioned 
 
 We may update this page when Celeste, our providers, our features or the law change. When a change matters, we publish the new version with its effective date, sum up what changed, and make reasonable efforts to tell the users concerned in the app or by another usual channel. If a new feature processes data in a materially different way, we may explain it when you turn it on.
 
-The public Git history shows how this page changed. It doesn't replace a notice or a consent that the law requires.
+The [public Git history](https://github.com/vbxq/celeste/commits/main/documents/privacy_policy.md) shows how this page changed. It doesn't replace a notice or a consent that the law requires.
 
 ## Translations
 

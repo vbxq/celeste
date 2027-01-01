@@ -6,41 +6,50 @@ Short answers. The binding texts are the [Terms of Service](./terms_of_service.m
 
 ### What exactly is Celeste?
 
-A chat service that runs on its own reimplementation of Discord's backend, written from scratch. It speaks the same API, so the clients, bots and libraries made for Discord work here once they are pointed at Celeste. Everything else is separate: our servers, our rules, our way of paying for it. It is not affiliated with Discord.
+It's a chat app running on our own reimplementation of Discord's backend, written from scratch. It speaks the same API, so clients, bots and libraries made for Discord work here once you point them at Celeste. The servers, the rules and the bugs are all ours.
 
-If you came to talk with friends or run a community, that's all you need to know.
+We're not affiliated with Discord.
 
 ---
 
 ### Why are you building this?
 
-Mostly because it's a hard and interesting problem. Rebuilding a backend this large from the outside, closely enough that the client can't tell, is most of the appeal.
+Honestly? We wanted to see if we could.
 
-Then there is the age verification Discord is rolling out. For a lot of people that's a dealbreaker, and for us too.
+Rebuilding a backend this big from the outside, closely enough that the client doesn't notice, is a ridiculous amount of work and a lot of fun. That's pretty much the whole story.
 
-There is also where Discord went with Orbs, quests, Nitro, badges and avatar decorations. It turned into an RPG where everything is monetized. Here, those things are free. It costs us almost nothing to keep them that way.
+---
 
-And there is moderation: accounts disabled without explanation, bans with no real recourse. On Celeste we step in when something is illegal, puts people in danger or attacks the service, we tell you why, and the rest is left to server owners and their teams.
+### Why would I use Celeste?
+
+You might not need to! If all your friends are on Discord and you're happy there, stay. It's a great app.
+
+But you might like it here if:
+
+- you're curious how something like this works, and want to poke at it
+- you want a small place where the people who build it actually answer
+- you like your profile fancy: cosmetics are free
+- you make bots and want somewhere new to run them
+
+And it doesn't have to be one or the other. You can use both.
 
 ---
 
 ### Is Celeste open source / self-hostable?
 
-No, and you can't self-host it today. There is no public build to download or run.
+Not today. We're two people, and we'd rather get it right before opening it up. Some libraries and tools may come first.
 
-We put an enormous amount of time into this and we aren't ready to hand all of it over. The main instance also has to survive first, and a fully public backend would be easy to clone and fragment. Some pieces may open up over time, such as libraries and tools. The core service won't, for now.
-
-If you want to know how something works, ask in #general on our main server. If we can answer without exposing something sensitive, we usually will.
+Want to know how something works? Ask us in #public-chat. Careful, we like talking about it.
 
 ---
 
 ### Are my messages private? Can you read them?
 
-They aren't end-to-end encrypted, same as Discord. Our servers can read them, and the people who run Celeste have the technical means to open a conversation, private ones included. Calls aren't end-to-end encrypted either, and they aren't recorded. If you need a guarantee that nobody can read a message, us included, use Signal.
+Messages aren't end-to-end encrypted, and the people who run Celeste have the technical means to open them. Calls aren't end-to-end encrypted either, unlike on Discord, where they are. They're never recorded.
 
-We don't go reading private conversations. We look when something is reported to us (the report brings the message and some of those around it), when child abuse material is involved, when the security of the service needs it, or when the law requires it. Programs also compare messages and links to catch spam, in private conversations too.
+We don't go reading private conversations. We look when something is reported to us (the report brings the message and some of those around it), when child abuse material is involved, when the security of the service needs it, or when the law requires it.
 
-If someone annoys you or posts things you don't like, block them.
+If you need a guarantee that nobody can read you, us included, use Signal. We mean it.
 
 ---
 
@@ -65,7 +74,7 @@ We don't want Celeste to become an ad platform, or user data to become the produ
 
 ### What happens if the project shuts down one day?
 
-We want Celeste to last. If it had to end, we would warn everyone well in advance, publicly and through every channel we have, and give you ways to get your data back: messages, servers, files, contacts and whatever else can reasonably be exported. An emergency or a legal order could make that impossible, and the [Terms](./terms_of_service.md#service-changes-availability-and-shutdown) say so.
+We want Celeste to last. If it had to end, we would warn everyone well in advance, publicly and through every channel we have, and give you ways to get your data back: messages, servers, files, contacts and whatever else can reasonably be exported. An emergency or a legal order could make that impossible, and the [Terms](./terms_of_service.md#outages-and-shutdown) say so.
 
 ---
 
@@ -73,11 +82,11 @@ We want Celeste to last. If it had to end, we would warn everyone well in advanc
 
 We step in when something is illegal, puts people in danger or attacks the platform.
 
-Some things are never tolerated and can get you removed at once: child abuse material, doxxing, credible threats, incitement to violence, organized fraud, content covered by international sanctions, and anything that clearly falls under criminal law. We follow our legal obligations where they apply.
+Some things are never tolerated and can get you removed at once: child abuse material, doxxing, credible threats, hateful conduct, incitement to violence, organized fraud, content covered by international sanctions, and anything that clearly falls under criminal law. We follow our legal obligations where they apply.
 
 We also act on what makes the service worse for everyone without always being criminal, such as spam, mass automated abuse, ban evasion and attacks on the infrastructure.
 
-Personal disputes, unpleasant opinions, offensive content, bad jokes and communities whose culture you don't like are handled by each server. Talk to its moderators, block the person, or leave.
+Personal disputes, unpleasant opinions, bad jokes and communities whose culture you don't like are handled by each server. Talk to its moderators, block the person, or leave.
 
 **What about NSFW?**
 

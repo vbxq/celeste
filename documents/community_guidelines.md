@@ -95,7 +95,7 @@ Content that glorifies real suffering or encourages others to reproduce it may b
 
 ## Protect children and teenagers
 
-A minor here is anyone under 18, whatever the minimum age to register in their country. That minimum is in the [Terms of Service](./terms_of_service.md#age-requirements-and-responsibility-of-parents-and-legal-guardians).
+A minor here is anyone under 18, whatever the minimum age to register in their country. That minimum is in the [Terms of Service](./terms_of_service.md#how-old-you-must-be).
 
 ### 10. Never create, possess, request, or distribute child sexual abuse material
 
@@ -243,7 +243,7 @@ Don't knowingly use Celeste to infringe copyright, trademarks, database rights, 
 
 Discussion, research, interoperability, criticism, quotation, parody and other uses the law protects remain allowed.
 
-To complain about an infringement, follow the [Terms of Service](./terms_of_service.md#copyright-and-intellectual-property-complaints), or our Copyright and Intellectual Property Policy if we publish one.
+To complain about an infringement, follow the [Terms of Service](./terms_of_service.md#if-someone-copies-your-work), or our Copyright and Intellectual Property Policy if we publish one.
 
 ### 28. Do not sell or facilitate illegal or dangerous goods
 
@@ -316,7 +316,7 @@ We consider seriousness, context, actual and possible harm, intent, repetition, 
 
 We may act against accounts, servers, bots or applications that try to get around a sanction or carry on through another account or community.
 
-You are told what we decided, why, and how to contest it. [Appeals](./terms_of_service.md#appeals) are described in the Terms of Service.
+You are told what we decided, why, and how to contest it. [Appeals](./terms_of_service.md#contesting-a-decision) are described in the Terms of Service.
 
 ## What these Guidelines do not prohibit
 

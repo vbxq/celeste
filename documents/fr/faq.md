@@ -8,41 +8,50 @@ Des réponses courtes. Les textes qui engagent sont les [Conditions d'utilisatio
 
 ### Qu'est-ce que Celeste, exactement ?
 
-Un service de discussion qui fonctionne sur sa propre réimplémentation du serveur de Discord, écrite de zéro. Il parle la même API : les clients, bots et bibliothèques faits pour Discord marchent donc ici une fois dirigés vers Celeste. Tout le reste est séparé : nos serveurs, nos règles, notre façon de le financer. Il n'est pas affilié à Discord.
+C'est une application de discussion qui tourne sur notre propre réimplémentation du backend de Discord, écrite de zéro. Elle parle la même API : les clients, bots et bibliothèques faits pour Discord marchent donc ici une fois dirigés vers Celeste. Les serveurs, les règles et les bugs sont tous à nous.
 
-Si vous êtes venu parler avec des amis ou animer une communauté, c'est tout ce que vous avez besoin de savoir.
+Nous ne sommes pas affiliés à Discord.
 
 ---
 
 ### Pourquoi construisez-vous cela ?
 
-Surtout parce que c'est un problème difficile et intéressant. Reconstruire de l'extérieur un serveur aussi grand, d'assez près pour que le client ne voie pas la différence, fait l'essentiel de l'attrait.
+Honnêtement ? On voulait voir si on en était capables.
 
-Il y a ensuite la vérification d'âge que Discord met en place. Pour beaucoup de gens, c'est rédhibitoire, et pour nous aussi.
+Reconstruire de l'extérieur un backend aussi gros, d'assez près pour que le client ne remarque rien, c'est une quantité de travail ridicule et beaucoup de plaisir. Voilà à peu près toute l'histoire.
 
-Il y a aussi la direction que Discord a prise avec les Orbs, les quêtes, Nitro, les badges et les décorations d'avatar. C'est devenu un jeu de rôle où tout est monétisé. Ici, ces choses sont gratuites. Les garder ainsi ne nous coûte presque rien.
+---
 
-Et il y a la modération : des comptes désactivés sans explication, des bannissements sans véritable recours. Sur Celeste, nous intervenons lorsque quelque chose est illégal, met des personnes en danger ou attaque le service, nous vous disons pourquoi, et le reste revient aux propriétaires des serveurs et à leurs équipes.
+### Pourquoi utiliser Celeste ?
+
+Vous n'en avez peut-être pas besoin ! Si tous vos amis sont sur Discord et que vous y êtes bien, restez-y. C'est une super application.
+
+Mais vous pourriez vous plaire ici si :
+
+- vous êtes curieux de savoir comment une chose pareille fonctionne, et vous voulez mettre les mains dedans
+- vous voulez un petit endroit où les gens qui le construisent répondent vraiment
+- vous aimez les profils bien décorés : les éléments cosmétiques sont gratuits
+- vous faites des bots et cherchez un nouvel endroit où les faire tourner
+
+Et rien n'oblige à choisir. Vous pouvez utiliser les deux.
 
 ---
 
 ### Celeste est-il open source ou peut-on l'héberger soi-même ?
 
-Non, et vous ne pouvez pas l'héberger vous-même aujourd'hui. Il n'existe pas de version publique à télécharger ou à faire fonctionner.
+Pas aujourd'hui. Nous sommes deux, et nous préférons bien faire les choses avant de l'ouvrir. Des bibliothèques et des outils viendront peut-être d'abord.
 
-Nous y consacrons énormément de temps et nous ne sommes pas prêts à tout céder. L'instance principale doit aussi survivre d'abord, et un serveur entièrement public serait facile à cloner et à fragmenter. Certains morceaux pourront s'ouvrir avec le temps, comme des bibliothèques et des outils. Le cœur du service ne le sera pas, pour l'instant.
-
-Si vous voulez savoir comment quelque chose fonctionne, demandez dans #general sur notre serveur principal. Si nous pouvons répondre sans exposer quelque chose de sensible, nous le faisons en général.
+Vous voulez savoir comment quelque chose fonctionne ? Demandez-nous dans #public-chat. Attention, on adore en parler.
 
 ---
 
 ### Mes messages sont-ils privés ? Pouvez-vous les lire ?
 
-Ils ne sont pas chiffrés de bout en bout, comme chez Discord. Nos serveurs peuvent les lire, et les personnes qui font fonctionner Celeste ont les moyens techniques d'ouvrir une conversation, y compris privée. Les appels ne sont pas non plus chiffrés de bout en bout, et ils ne sont pas enregistrés. Si vous avez besoin de la garantie que personne ne peut lire un message, nous compris, utilisez Signal.
+Les messages ne sont pas chiffrés de bout en bout, et les personnes qui font fonctionner Celeste ont les moyens techniques de les ouvrir. Les appels ne sont pas chiffrés de bout en bout non plus, contrairement à Discord, où ils le sont. Ils ne sont jamais enregistrés.
 
-Nous n'allons pas lire des conversations privées. Nous regardons lorsque quelque chose nous est signalé (le signalement apporte le message et certains de ceux qui l'entourent), lorsqu'il s'agit de contenus d'abus sur des enfants, lorsque la sécurité du service l'exige ou lorsque la loi l'impose. Des programmes comparent aussi les messages et les liens pour repérer le spam, y compris dans les conversations privées.
+Nous n'allons pas lire les conversations privées. Nous regardons lorsque quelque chose nous est signalé (le signalement apporte le message et certains de ceux qui l'entourent), lorsqu'il s'agit de contenus d'abus sur des enfants, lorsque la sécurité du service l'exige ou lorsque la loi l'impose.
 
-Si quelqu'un vous agace ou publie des choses que vous n'aimez pas, bloquez-le.
+Si vous avez besoin de la garantie que personne ne peut vous lire, nous compris, utilisez Signal. Nous sommes sérieux.
 
 ---
 
@@ -67,7 +76,7 @@ Nous ne voulons pas que Celeste devienne une plateforme publicitaire, ni que les
 
 ### Que se passe-t-il si le projet s'arrête un jour ?
 
-Nous voulons que Celeste dure. S'il devait prendre fin, nous préviendrions tout le monde bien à l'avance, publiquement et par tous les moyens dont nous disposons, et nous vous donnerions des moyens de récupérer vos données : messages, serveurs, fichiers, contacts et tout ce qui peut raisonnablement être exporté. Une urgence ou une injonction légale pourrait rendre cela impossible, et les [Conditions](./terms_of_service.md#modifications-disponibilité-et-arrêt-du-service) le disent.
+Nous voulons que Celeste dure. S'il devait prendre fin, nous préviendrions tout le monde bien à l'avance, publiquement et par tous les moyens dont nous disposons, et nous vous donnerions des moyens de récupérer vos données : messages, serveurs, fichiers, contacts et tout ce qui peut raisonnablement être exporté. Une urgence ou une injonction légale pourrait rendre cela impossible, et les [Conditions](./terms_of_service.md#pannes-et-arrêt) le disent.
 
 ---
 
@@ -75,11 +84,11 @@ Nous voulons que Celeste dure. S'il devait prendre fin, nous préviendrions tout
 
 Nous intervenons lorsque quelque chose est illégal, met des personnes en danger ou attaque la plateforme.
 
-Certaines choses ne sont jamais tolérées et peuvent vous faire exclure immédiatement : les contenus d'abus sur des enfants, la divulgation de données personnelles, les menaces crédibles, l'incitation à la violence, la fraude organisée, les contenus visés par des sanctions internationales, et tout ce qui relève clairement du droit pénal. Nous respectons nos obligations légales là où elles s'appliquent.
+Certaines choses ne sont jamais tolérées et peuvent vous faire exclure immédiatement : les contenus d'abus sur des enfants, la divulgation de données personnelles, les menaces crédibles, la conduite haineuse, l'incitation à la violence, la fraude organisée, les contenus visés par des sanctions internationales, et tout ce qui relève clairement du droit pénal. Nous respectons nos obligations légales là où elles s'appliquent.
 
 Nous agissons aussi sur ce qui dégrade le service pour tout le monde sans être toujours pénal, comme le spam, les abus automatisés en masse, le contournement d'un bannissement et les attaques contre l'infrastructure.
 
-Les disputes personnelles, les opinions déplaisantes, les contenus offensants, les mauvaises blagues et les communautés dont vous n'aimez pas la culture sont l'affaire de chaque serveur. Parlez à ses modérateurs, bloquez la personne, ou partez.
+Les disputes personnelles, les opinions déplaisantes, les mauvaises blagues et les communautés dont vous n'aimez pas la culture sont l'affaire de chaque serveur. Parlez à ses modérateurs, bloquez la personne, ou partez.
 
 **Et les contenus pour adultes (NSFW) ?**
 

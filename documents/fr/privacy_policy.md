@@ -1,7 +1,7 @@
 # Politique de confidentialité de Celeste
 
-**En vigueur : 28 décembre 2026**  
-**Dernière mise à jour : 31 décembre 2026**  
+**En vigueur : 1er janvier 2027**  
+**Dernière mise à jour : 1er janvier 2027**  
 Cette page traduit la [version anglaise](../privacy_policy.md), qui l'emporte en cas de différence, dans la mesure où la loi le permet.
 
 ## En bref
@@ -12,7 +12,7 @@ Nous conservons ce dont un service de discussion a besoin pour fonctionner, et n
 
 Cette page dit quelles données personnelles Celeste traite, pourquoi, qui les reçoit, combien de temps nous les conservons et ce que vous pouvez faire à leur sujet. Elle couvre les services décrits dans les [Conditions d'utilisation](./terms_of_service.md).
 
-« Celeste », « nous » et « notre » désignent l'équipe qui fait fonctionner Celeste. Nous décidons pourquoi et comment les données décrites ici sont traitées, ce qui fait de nous leur responsable de traitement. Les Conditions disent qui édite Celeste, sous [Qui nous sommes](./terms_of_service.md#qui-nous-sommes). Les « données personnelles » ou « informations personnelles » sont toute information sur une personne identifiée ou qui peut l'être.
+« Celeste », « nous » et « notre » désignent l'équipe qui fait fonctionner Celeste. Nous décidons pourquoi et comment les données décrites ici sont traitées, ce qui fait de nous leur responsable de traitement. Les Conditions disent qui édite Celeste, sous [Les personnes derrière Celeste](./terms_of_service.md#les-personnes-derrière-celeste). Les « données personnelles » ou « informations personnelles » sont toute information sur une personne identifiée ou qui peut l'être.
 
 Pour tout ce qui concerne vos données, écrivez à `privacy@celeste.gg`.
 
@@ -24,13 +24,13 @@ Nous ne vendons ni ne louons de données personnelles. Nous ne les partageons pa
 
 Nous collectons ce qui est raisonnablement nécessaire pour faire fonctionner, sécuriser, entretenir et améliorer Celeste. Si une fonctionnalité facultative a besoin de plus, nous l'expliquons lorsque vous l'activez.
 
-Des programmes traitent vos données pour faire marcher les fonctionnalités : la recherche, la conversion des images et des vidéos, la détection du spam. C'est autre chose que d'entraîner un modèle d'IA à usage général dessus.
+Des programmes traitent vos données pour faire marcher les fonctionnalités : la recherche, la conversion des images et des vidéos, la reconnaissance des contenus sexuels, la détection du spam. C'est autre chose que d'entraîner un modèle d'IA à usage général dessus.
 
 ## Où cette politique s'applique
 
 Elle s'applique à ce que nous traitons par nos services, et à ce que vous nous envoyez lorsque vous écrivez par e-mail, signalez quelque chose, faites appel, répondez à une enquête, signalez une vulnérabilité ou demandez de l'aide.
 
-Elle ne couvre pas les services exploités par d'autres : bots, applications, sites, intégrations, prestataires de paiement, modifications du client. Ils ont leurs propres politiques : lisez-les et vérifiez les permissions qu'ils demandent avant de les utiliser. Les propriétaires et modérateurs de serveurs peuvent aussi traiter des informations pour leur propre communauté. Nous ne contrôlons pas ce qu'ils exportent, enregistrent ou font en dehors des outils que nous leur donnons.
+Elle ne couvre pas les services exploités par d'autres : bots, applications, sites, intégrations, modifications du client. Ils ont leurs propres politiques : lisez-les et vérifiez les permissions qu'ils demandent avant de les utiliser. Les propriétaires et modérateurs de serveurs peuvent aussi traiter des informations pour leur propre communauté. Nous ne contrôlons pas ce qu'ils exportent, enregistrent ou font en dehors des outils que nous leur donnons.
 
 ## Les informations que nous collectons
 
@@ -66,7 +66,9 @@ Qui peut les voir dépend de l'endroit où vous les mettez. Un message privé es
 
 ### Informations sur la voix, la vidéo et les diffusions
 
-Les appels et les diffusions passent par nos serveurs en temps réel. Nous ne les enregistrons ni ne les stockons. La connexion entre vous et nos serveurs est chiffrée, mais les appels ne sont pas chiffrés de bout en bout : nos serveurs pourraient techniquement accéder au son et à l'image qu'ils transmettent.
+Les appels passent par un serveur vocal de la région choisie dans les paramètres, ou par le plus proche par défaut. Aujourd'hui, ces serveurs sont en France et aux États-Unis. Nous mettons cette page à jour avant d'ajouter un nouveau pays.
+
+Les appels et les diffusions passent par ces serveurs en temps réel. Nous ne les enregistrons ni ne les stockons. La connexion entre vous et nos serveurs est chiffrée, mais les appels ne sont pas chiffrés de bout en bout : nos serveurs pourraient techniquement accéder au son et à l'image qu'ils transmettent.
 
 Pour établir un appel et le maintenir, nous traitons qui y participe, le salon, l'heure et la durée de connexion, la région, la qualité du réseau, la latence, la perte de paquets, ce que votre appareil sait faire et ce dont nous avons besoin pour corriger un problème. Une diffusion a une image d'aperçu, qui n'existe que tant qu'elle est en direct.
 
@@ -76,7 +78,11 @@ Ce que vous choisissez d'enregistrer, comme un message vocal, est un contenu com
 
 Les médias envoyés sont traités pour pouvoir être stockés, affichés, diffusés, retrouvés et lus sur différents appareils : compression, redimensionnement, conversion, miniatures, aperçus, formes d'onde, lecture de leurs données techniques, mise en cache. Nous n'utilisons le résultat que pour faire marcher la fonctionnalité, protéger le service, ou respecter la loi et nos politiques. Votre fichier reste à vous.
 
-Nous n'analysons pas les fichiers à la recherche de virus aujourd'hui. Regardez ce que vous téléchargez avant de l'ouvrir.
+Des programmes cherchent aussi les contenus sexuels dans les images et les vidéos envoyées dans les messages, et dans les images des liens. Ils les vérifient toutes, messages privés compris, parce que chaque personne peut choisir de flouter ou de bloquer ces contenus, qu'un serveur peut les faire retirer, et que nos applications les gardent cachés aux moins de 18 ans. D'une vidéo, ils regardent trois images.
+
+Cette vérification se fait sur nos propres serveurs, en France et aux États-Unis, avec des modèles qui font partie de notre logiciel. Aucune image n'est envoyée à une autre entreprise pour cela, et aucune ne sert à entraîner un modèle. Le résultat est conservé avec le message, aussi longtemps que lui, et n'alerte personne. Si vous nous dites qu'une image a été marquée à tort, nous gardons cette information 90 jours. Les avatars, bannières, icônes de serveur, émojis et autocollants ne sont pas vérifiés. Les programmes peuvent se tromper, dans les deux sens.
+
+Nous n'analysons pas les fichiers à la recherche de virus. Faites attention à ce que vous téléchargez et ouvrez.
 
 ### Informations de signalement, d'appel et de modération
 
@@ -93,10 +99,6 @@ Lorsque vous nous écrivez, à l'une ou l'autre de nos adresses, nous traitons v
 Si vous signalez une vulnérabilité, nous traitons vos coordonnées, votre rapport, la preuve de concept, les journaux, les captures d'écran et ce dont nous avons besoin d'autre pour enquêter. La [Politique de divulgation des vulnérabilités](./vulnerability_disclosure_policy.md) dit comment nous le traitons.
 
 Les rapports de bugs sur GitHub sont publics. Avant d'en publier un, retirez les données personnelles, jetons, cookies, messages privés, identifiants, invitations privées et autres secrets.
-
-### Informations de paiement et de soutien
-
-Rien n'est vendu sur Celeste, donc nous ne détenons aucune information de paiement. Si cela devait changer, cette page dirait d'abord qui gère les paiements, ce que ce prestataire collecte et ce que nous recevons. En temps normal, nous ne recevrions ni ne stockerions les données complètes de votre carte.
 
 ### Informations sur les développeurs et les applications
 
@@ -124,7 +126,7 @@ Nous mesurons le fonctionnement du service : durée des requêtes, latence, fil
 
 Pour protéger Celeste et ses utilisateurs, nous traitons les adresses IP, les connexions et les tentatives échouées, les changements de session, les limites de requêtes, des indices sur les appareils et les clients, les liens suspects entre comptes, les signaux de spam, les signalements, les sanctions passées et les schémas qui évoquent une fraude, le contournement d'un bannissement, l'extraction de données, des raids, des attaques ou des comptes volés.
 
-Des programmes comparent aussi les messages et les liens, y compris privés, pour repérer une même chose envoyée à beaucoup de personnes. Lorsque c'est légal et raisonnablement nécessaire, ils peuvent analyser de façon limitée des contenus, fichiers, liens, métadonnées ou comportements pour trouver du spam, des logiciels malveillants, des risques pour les enfants, une activité interdite grave ou des attaques. Nous n'utilisons jamais cela pour un profilage commercial.
+Des programmes comparent aussi les messages et les liens, y compris privés, pour repérer une même chose envoyée à beaucoup de personnes. Lorsque c'est légal et raisonnablement nécessaire, ils peuvent analyser de façon limitée des contenus, images, liens, métadonnées ou comportements pour trouver du spam, des risques pour les enfants, une activité interdite grave ou des attaques. Nous n'utilisons jamais cela pour un profilage commercial.
 
 ### Informations reçues d'autres utilisateurs
 
@@ -152,21 +154,21 @@ Raison : le contrat. Vous n'êtes pas obligé de nous donner ces informations, 
 
 ### Assurer la sécurité des comptes et du service
 
-Nous utilisons des informations techniques, de comportement, de compte, de contenu et de sécurité pour vérifier qui se connecte, détecter les comptes compromis, appliquer les limites de requêtes, trouver des logiciels malveillants, enquêter sur des attaques, prévenir la fraude et protéger notre infrastructure.
+Nous utilisons des informations techniques, de comportement, de compte, de contenu et de sécurité pour vérifier qui se connecte, détecter les comptes compromis, appliquer les limites de requêtes, enquêter sur des attaques, prévenir la fraude et protéger notre infrastructure.
 
 Raison : le contrat, et notre intérêt légitime à avoir un service sûr et fiable. Nous le mettons en balance avec le type de données, ce à quoi vous pouvez raisonnablement vous attendre, l'effet possible sur vous et la protection des mineurs.
 
 ### Faire respecter nos règles et protéger les utilisateurs
 
-Nous utilisons les signalements, les contenus, les métadonnées, les liens entre comptes et des informations techniques pour faire respecter les Conditions et les Règles de la communauté : examiner les messages signalés et leur contexte, trouver le spam, enquêter sur des inquiétudes relatives à la sécurité des enfants et sur des abus coordonnés, restreindre des fichiers dangereux, conserver des preuves, traiter les sanctions et les appels.
+Nous utilisons les signalements, les contenus, les métadonnées, les liens entre comptes et des informations techniques pour faire respecter les Conditions et les Règles de la communauté : examiner les messages signalés et leur contexte, trouver le spam, enquêter sur des inquiétudes relatives à la sécurité des enfants et sur des abus coordonnés, conserver des preuves, traiter les sanctions et les appels.
 
 Raison : selon le cas, le contrat, notre intérêt légitime à protéger les utilisateurs et le service, une obligation légale, ou les intérêts vitaux d'une personne en danger grave et immédiat.
 
 ### Faire fonctionner des systèmes automatisés de modération et de sécurité
 
-Des règles, des empreintes, des scores de réputation, des statistiques et d'autres outils automatisés recherchent le spam, les logiciels malveillants, les comptes compromis, les contenus illégaux, les attaques et les infractions graves. Nous pouvons aussi utiliser des classificateurs ou de l'apprentissage automatique pour cela, et jamais vos contenus privés pour entraîner un modèle d'IA à usage général.
+Des règles, des empreintes, des scores de réputation, des statistiques et d'autres outils automatisés recherchent le spam, les comptes compromis, les contenus illégaux, les attaques et les infractions graves. Nous pouvons aussi utiliser des classificateurs ou de l'apprentissage automatique pour cela, et jamais vos contenus privés pour entraîner un modèle d'IA à usage général.
 
-Ces outils peuvent marquer quelque chose, le trier, le placer dans une file d'examen, bloquer un fichier, vous ralentir, mettre fin à une session ou retenir une action. Lorsqu'un compte envoie la même chose à beaucoup de personnes, ou se joint à d'autres qui le font, ils peuvent aussi le bloquer pendant un temps et retirer ces messages avant qu'une personne ait regardé. Vous le voyez dans Statut du compte, et vous pouvez demander qu'une personne l'examine.
+Ces outils peuvent marquer quelque chose, le trier, le placer dans une file d'examen, refuser une image déjà retirée, vous ralentir, mettre fin à une session ou retenir une action. Lorsqu'un compte envoie la même chose à beaucoup de personnes, ou se joint à d'autres qui le font, ils peuvent aussi le bloquer pendant un temps et retirer ces messages avant qu'une personne ait regardé. Vous le voyez dans Statut du compte, et vous pouvez demander qu'une personne l'examine.
 
 En dehors d'une menace de sécurité urgente, une décision ayant des effets juridiques ou d'une gravité comparable pour vous ne doit pas reposer sur un programme seul, sans réelle possibilité d'examen humain. Une personne examine chaque appel recevable.
 
@@ -175,10 +177,6 @@ En dehors d'une menace de sécurité urgente, une décision ayant des effets jur
 Nous utilisons les informations de compte, les messages, les journaux techniques et d'autres informations utiles pour vous répondre, récupérer des comptes, enquêter sur des bugs et traiter des réclamations.
 
 Raison : le contrat, ou notre intérêt légitime à aider les utilisateurs et à entretenir le service.
-
-### Traiter les paiements et les avantages des soutiens
-
-Il n'y en a pas aujourd'hui. S'il y en a un jour, nous décrirons ici ce que nous utilisons et la base légale correspondante avant le premier paiement.
 
 ### Améliorer la fiabilité et les performances
 
@@ -232,8 +230,8 @@ Ces entreprises travaillent pour nous ou reçoivent des données en raison d'une
 
 | Qui | Pour quoi | Ce qu'ils peuvent traiter | Où |
 | --- | --- | --- | --- |
-| OVHcloud | Nos serveurs principaux : bases de données, messages, API, appels, journaux, nos e-mails | Tout ce qui est décrit sur cette page, sauf les fichiers envoyés | France |
-| IONOS | Deux serveurs : le panneau de l'équipe et la page d'état sur l'un ; les appels, les aperçus de liens, la conversion des médias et les e-mails de secours sur l'autre | Ce qui passe par ces tâches, y compris les messages privés et les signalements lorsque l'équipe les ouvre | États-Unis |
+| OVHcloud | Nos serveurs principaux : bases de données, messages, API, appels qui passent par la France, recherche de contenus sexuels dans les images, journaux, nos e-mails | Tout ce qui est décrit sur cette page, sauf les fichiers envoyés | France |
+| IONOS | Deux serveurs : le panneau de l'équipe et la page d'état sur l'un ; les appels qui passent par les États-Unis, les aperçus de liens, la conversion des médias, la recherche de contenus sexuels dans les images et les e-mails de secours sur l'autre | Ce qui passe par ces tâches, y compris les messages privés et les signalements lorsque l'équipe les ouvre | États-Unis |
 | Cloudflare | Noms de domaine, trafic, protection contre les attaques, fichiers en cache | Adresses IP, requêtes et ce qu'elles transportent, fichiers en cache | Monde entier |
 | Backblaze B2 | Stockage des fichiers envoyés, et des sauvegardes que nous chiffrons avant l'envoi | Les fichiers, leurs identifiants et métadonnées ; des sauvegardes qu'il ne peut pas lire | Amsterdam |
 | Google (Firebase) | Notifications sur Android | L'identifiant de notification de votre téléphone, et le texte affiché dans la notification : qui a écrit, où, le message | Monde entier |
@@ -283,6 +281,7 @@ Nous ne conservons les données personnelles que le temps raisonnablement néces
 | Journaux techniques, de sécurité et de performance, y compris ceux des appels | 14 jours dans notre système de journaux, jusqu'à 30 jours sur les machines. Des mesures agrégées ou anonymisées peuvent être conservées plus longtemps |
 | Appels, vidéo et diffusions | Non stockés |
 | Messages vocaux | Comme tout autre contenu, jusqu'à leur suppression |
+| Résultat de la recherche de contenus sexuels | Aussi longtemps que le message |
 | Index de recherche et aperçus générés | Aussi longtemps que le contenu dont ils proviennent |
 | Copies temporaires faites pendant la conversion des médias | Supprimées après le traitement |
 | Le journal d'un serveur | 90 jours |
@@ -302,7 +301,7 @@ Nous pouvons supprimer plus tôt ce qui n'est plus nécessaire. Nous pouvons con
 
 Allez dans Paramètres utilisateur, Compte, Supprimer le compte. Si vous êtes propriétaire de serveurs, donnez-les d'abord à quelqu'un ou supprimez-les.
 
-Pendant 14 jours, vous pouvez revenir en vous connectant. Ensuite, nous effaçons ou anonymisons ce qui vous identifie : nom, e-mail, mot de passe, sessions, appareils, adresses, réglages, amis, notes, articles de la boutique. Vos messages restent dans leurs conversations sous le nom « Deleted User », suivi d'un numéro, car ils font aussi partie de l'histoire des autres. Supprimez ceux que vous ne voulez pas laisser avant de partir, ou écrivez-nous. Nous ne pouvons pas supprimer ce que quelqu'un d'autre a téléchargé, cité, transféré ou enregistré.
+Pendant 14 jours, vous pouvez revenir en vous connectant. Ensuite, nous effaçons ou anonymisons ce qui vous identifie : nom, e-mail, mot de passe, sessions, appareils, adresses, réglages, amis, notes, décorations du profil. Vos messages restent dans leurs conversations sous le nom « Deleted User », suivi d'un numéro, car ils font aussi partie de l'histoire des autres. Supprimez ceux que vous ne voulez pas laisser avant de partir, ou écrivez-nous. Nous ne pouvons pas supprimer ce que quelqu'un d'autre a téléchargé, cité, transféré ou enregistré.
 
 Les sauvegardes vous oublient sous 90 jours.
 
@@ -386,7 +385,9 @@ La loi française vous permet aussi de laisser des directives sur le sort de vos
 
 Nos bases de données et nos serveurs principaux sont en France, chez OVHcloud. Les fichiers envoyés sont stockés à Amsterdam. Nous ne prétendons pas que chaque copie ou chaque requête reste dans l'Union européenne.
 
-Deux de nos serveurs sont aux États-Unis, chez IONOS. L'un fait fonctionner le panneau de l'équipe : ce que l'équipe y ouvre, un message signalé par exemple, passe donc par lui. L'autre transporte des appels, lit les liens que les gens publient pour en faire des aperçus, et convertit des images et des vidéos.
+Les appels passent par un serveur vocal de la région choisie dans les paramètres, ou par le plus proche par défaut. Aujourd'hui, ces serveurs sont en France et aux États-Unis. Nous mettons cette page à jour avant d'ajouter un nouveau pays.
+
+Deux de nos serveurs sont aux États-Unis, chez IONOS. L'un fait fonctionner le panneau de l'équipe : ce que l'équipe y ouvre, un message signalé par exemple, passe donc par lui. L'autre est le serveur vocal des États-Unis. Il lit aussi les liens que les gens publient pour en faire des aperçus, convertit des images et des vidéos, et y cherche parfois les contenus sexuels.
 
 Cloudflare travaille dans le monde entier : une requête ou une copie en cache d'un fichier peut être traitée près de la personne qui l'a demandée. Google, hCaptcha, Klipy, Backblaze et les services que vous liez peuvent aussi traiter des données limitées hors de l'Espace économique européen.
 
@@ -408,7 +409,7 @@ Nous pouvons traiter des données limitées sur des personnes qui n'ont pas de c
 
 Nous pouvons mettre cette page à jour lorsque Celeste, nos prestataires, nos fonctionnalités ou la loi changent. Lorsqu'un changement est important, nous publions la nouvelle version avec sa date d'entrée en vigueur, résumons ce qui a changé et faisons des efforts raisonnables pour prévenir les utilisateurs concernés dans l'application ou par un autre moyen habituel. Si une nouvelle fonctionnalité traite des données d'une manière sensiblement différente, nous pouvons l'expliquer lorsque vous l'activez.
 
-L'historique Git public montre comment cette page a changé. Il ne remplace pas une notification ou un consentement que la loi exige.
+L'[historique Git public](https://github.com/vbxq/celeste/commits/main/documents/fr/privacy_policy.md) montre comment cette page a changé. Il ne remplace pas une notification ou un consentement que la loi exige.
 
 ## Traductions
 
